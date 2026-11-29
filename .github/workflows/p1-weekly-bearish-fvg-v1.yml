@@ -1,0 +1,22 @@
+name: P1 weekly bearish FVG shadow
+on:
+  push:
+    branches: ['research/p1-weekly-bearish-fvg-v1']
+    paths: ['.github/workflows/p1-weekly-bearish-fvg-v1.yml', 'research/p1_weekly_bearish_fvg_v1.py']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python research/p1_weekly_bearish_fvg_v1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: p1-weekly-bearish-fvg-results
+          path: fvg-results.json
