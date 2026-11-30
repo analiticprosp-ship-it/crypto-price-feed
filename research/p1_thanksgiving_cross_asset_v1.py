@@ -5,6 +5,17 @@ ASOF=D(2026,11,29)
 def load(symbol):
  candidates={'btcusd':['https://raw.githubusercontent.com/coinmetrics/data/master/csv/btc.csv'],'^spx':['https://fred.stlouisfed.org/graph/fredgraph.csv?id=SP500'],'^ndx':['https://fred.stlouisfed.org/graph/fredgraph.csv?id=NASDAQ100']}[symbol]
  errors=[]
+ if symbol!='btcusd':
+  ticker={'^spx':'%5EGSPC','^ndx':'%5ENDX'}[symbol]
+  for host in ['query1.finance.yahoo.com','query2.finance.yahoo.com']:
+   url='https://'+host+'/v8/finance/chart/'+ticker+'?period1=1325376000&period2=1796083200&interval=1d'
+   try:
+    with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=30) as resp:b=resp.read()
+    j=json.loads(b)['chart']['result'][0]
+    rows={dt.datetime.fromtimestamp(t,dt.timezone.utc).date():float(v) for t,v in zip(j['timestamp'],j['indicators']['quote'][0]['close']) if v is not None and dt.datetime.fromtimestamp(t,dt.timezone.utc).date()<=ASOF}
+    assert len(rows)>1000
+    return rows,dict(url=url,sha256=hashlib.sha256(b).hexdigest(),first=str(min(rows)),last=str(max(rows)),n=len(rows))
+   except Exception as e:errors.append(str(e))
  for url in candidates:
   try:
    with urllib.request.urlopen(urllib.request.Request(url,headers={'User-Agent':'Mozilla/5.0'}),timeout=90) as r:b=r.read()
@@ -55,6 +66,6 @@ for label,group in [('all',events),('deep_drawdown',[e for e in events if e['btc
   for k in data:
    vals=[e['horizons'][str(n)][k] for e in group if k in e['horizons'].get(str(n),{})]
    summary.append(dict(group=label,days=n,asset=k,n=len(vals),median=statistics.median(vals) if vals else None,positive=sum(v>0 for v in vals)))
-out=dict(missing_anchor_years=[y for y in range(2013,2027) if y not in [e['year'] for e in events]],status='SHADOW_RESEARCH_CANDIDATE_NOT_ACCEPTED',sources=sources,events=events,summary=summary,limitations=['Coin Metrics and FRED daily closes not synchronized intraday; calendar days, equity last close carried on nontrading days; revised history; no matched nonholiday controls; BTC ATH limited by available source history; 2026 right censored'])
+out=dict(missing_anchor_years=[y for y in range(2013,2027) if y not in [e['year'] for e in events]],status='SHADOW_RESEARCH_CANDIDATE_NOT_ACCEPTED',sources=sources,events=events,summary=summary,limitations=['Coin Metrics and Yahoo/FRED daily closes not synchronized intraday; calendar days, equity last close carried on nontrading days; revised history; no matched nonholiday controls; BTC ATH limited by available source history; 2026 right censored'])
 Path('thanksgiving-results.json').write_text(json.dumps(out,indent=2))
 print(json.dumps(dict(sources=sources,events=[{k:v for k,v in e.items() if k!='path'} for e in events],summary=summary),indent=2))
