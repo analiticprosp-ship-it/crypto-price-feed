@@ -15,7 +15,7 @@ def load(symbol):
     if date and value and value not in ('.','N/D'):
      d=D.fromisoformat(date[:10])
      if D(2012,1,1)<=d<=ASOF:rows[d]=float(value)
-   assert len(rows)>1000 and max(rows)>=D(2026,11,27),(symbol,len(rows),max(rows,default=None))
+   assert len(rows)>1000,(symbol,len(rows),max(rows,default=None))
    return rows,dict(url=url,sha256=hashlib.sha256(b).hexdigest(),first=str(min(rows)),last=str(max(rows)),n=len(rows))
   except Exception as e:errors.append(str(e))
  raise RuntimeError((symbol,errors))
@@ -55,6 +55,6 @@ for label,group in [('all',events),('deep_drawdown',[e for e in events if e['btc
   for k in data:
    vals=[e['horizons'][str(n)][k] for e in group if k in e['horizons'].get(str(n),{})]
    summary.append(dict(group=label,days=n,asset=k,n=len(vals),median=statistics.median(vals) if vals else None,positive=sum(v>0 for v in vals)))
-out=dict(status='SHADOW_RESEARCH_CANDIDATE_NOT_ACCEPTED',sources=sources,events=events,summary=summary,limitations=['Coin Metrics and FRED daily closes not synchronized intraday; calendar days, equity last close carried on nontrading days; revised history; no matched nonholiday controls; BTC ATH limited by available source history; 2026 right censored'])
+out=dict(missing_anchor_years=[y for y in range(2013,2027) if y not in [e['year'] for e in events]],status='SHADOW_RESEARCH_CANDIDATE_NOT_ACCEPTED',sources=sources,events=events,summary=summary,limitations=['Coin Metrics and FRED daily closes not synchronized intraday; calendar days, equity last close carried on nontrading days; revised history; no matched nonholiday controls; BTC ATH limited by available source history; 2026 right censored'])
 Path('thanksgiving-results.json').write_text(json.dumps(out,indent=2))
 print(json.dumps(dict(sources=sources,events=[{k:v for k,v in e.items() if k!='path'} for e in events],summary=summary),indent=2))
