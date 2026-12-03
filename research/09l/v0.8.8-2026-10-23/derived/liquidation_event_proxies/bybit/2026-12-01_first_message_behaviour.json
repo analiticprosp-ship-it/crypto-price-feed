@@ -1,0 +1,166 @@
+{
+  "coinglass_model2_pit": "MISSING",
+  "event_count": 3,
+  "frozen_selection": "FIRST_BTC_LIQ_MSG_AFTER_06_12_18_UTC_SESSION_START",
+  "liquidation_source": {
+    "btc_liquidation_messages": 1320,
+    "gzip_bytes": 242224,
+    "gzip_sha256": "c6ed6e203b9984c6c36b052dcd57dc2733316935983967f05430713beab1ced2",
+    "invalid": 0,
+    "kind": "observed_liquidation_messages",
+    "nonmonotonic_capture": 0,
+    "rows_all_symbols": 15287,
+    "status": "OK",
+    "url": "https://datasets.tardis.dev/v1/bybit/liquidations/2026/12/01/PERPETUALS.csv.gz"
+  },
+  "scientific_restrictions": [
+    "Observed liquidation messages are NOT predicted pre-event clusters or CoinGlass Model2 heatmaps.",
+    "No direct evidence of maker absorption, cancellation, or market-maker gamma.",
+    "Signs are based on vendor reported liquidation side; BUY shorts / SELL longs.",
+    "This is a first-message time-bucket sample, not a severity or representative event sample.",
+    "No calibrated cascade probability or cluster first-hit probability; no trading authorization."
+  ],
+  "selected_session_events": [
+    {
+      "event": {
+        "local_timestamp_us": 1796104967767772,
+        "observed_post_ticks": 8323,
+        "reported_liquidation_amount_native": 0.004,
+        "reported_liquidation_price": 60653.2,
+        "side": "buy"
+      },
+      "forward_outcomes_not_features": {
+        "30": {
+          "asof_age_ms": null,
+          "signed_return_bps": null
+        },
+        "300": {
+          "asof_age_ms": 21.633,
+          "signed_return_bps": -10.255375
+        },
+        "60": {
+          "asof_age_ms": 610.411,
+          "signed_return_bps": -10.453867
+        }
+      },
+      "maximum_same_direction_excursion_bps": 1.339815,
+      "pre_liquidation_features_only": {
+        "buy_amount_native_pre_30s": 20.093,
+        "flow_imbalance_pre_30s": 0.237902,
+        "momentum_pre_30s_bps": 3.061008,
+        "range_pre_30s_bps": 5.508129,
+        "sell_amount_native_pre_30s": 12.37,
+        "trades_pre_30s": 844
+      },
+      "price_behaviour_label": "OPPOSITE_REVERSAL_PROXY",
+      "reference_trade_asof": {
+        "age_ms": 423.661,
+        "price": 60456.1,
+        "timestamp_us": 1796104967344111
+      },
+      "session_start_hour": 6,
+      "session_utc": "06:00-12:00",
+      "status": "EVALUATED_BEHAVIOUR_PROXY"
+    },
+    {
+      "event": {
+        "local_timestamp_us": 1796128401761103,
+        "observed_post_ticks": 4782,
+        "reported_liquidation_amount_native": 0.015,
+        "reported_liquidation_price": 60974.8,
+        "side": "sell"
+      },
+      "forward_outcomes_not_features": {
+        "30": {
+          "asof_age_ms": 77.856,
+          "signed_return_bps": -1.70018
+        },
+        "300": {
+          "asof_age_ms": 212.266,
+          "signed_return_bps": 5.55828
+        },
+        "60": {
+          "asof_age_ms": 359.834,
+          "signed_return_bps": -0.0
+        }
+      },
+      "maximum_same_direction_excursion_bps": 6.40837,
+      "pre_liquidation_features_only": {
+        "buy_amount_native_pre_30s": 2.412,
+        "flow_imbalance_pre_30s": -0.849907,
+        "momentum_pre_30s_bps": -6.159356,
+        "range_pre_30s_bps": 8.010463,
+        "sell_amount_native_pre_30s": 29.728,
+        "trades_pre_30s": 617
+      },
+      "price_behaviour_label": "MIXED_OR_UNCLASSIFIED",
+      "reference_trade_asof": {
+        "age_ms": 286.679,
+        "price": 61170.0,
+        "timestamp_us": 1796128401474424
+      },
+      "session_start_hour": 12,
+      "session_utc": "12:00-18:00",
+      "status": "EVALUATED_BEHAVIOUR_PROXY"
+    },
+    {
+      "event": {
+        "local_timestamp_us": 1796148062760813,
+        "observed_post_ticks": 7295,
+        "reported_liquidation_amount_native": 0.042,
+        "reported_liquidation_price": 60244.3,
+        "side": "sell"
+      },
+      "forward_outcomes_not_features": {
+        "30": {
+          "asof_age_ms": 650.296,
+          "signed_return_bps": -9.151826
+        },
+        "300": {
+          "asof_age_ms": 259.249,
+          "signed_return_bps": 8.688442
+        },
+        "60": {
+          "asof_age_ms": 18.01,
+          "signed_return_bps": -1.638392
+        }
+      },
+      "maximum_same_direction_excursion_bps": 9.780704,
+      "pre_liquidation_features_only": {
+        "buy_amount_native_pre_30s": 11.032,
+        "flow_imbalance_pre_30s": -0.616725,
+        "momentum_pre_30s_bps": -9.787664,
+        "range_pre_30s_bps": 13.487772,
+        "sell_amount_native_pre_30s": 46.535,
+        "trades_pre_30s": 1403
+      },
+      "price_behaviour_label": "MIXED_OR_UNCLASSIFIED",
+      "reference_trade_asof": {
+        "age_ms": 35.748,
+        "price": 60425.1,
+        "timestamp_us": 1796148062725065
+      },
+      "session_start_hour": 18,
+      "session_utc": "18:00-24:00",
+      "status": "EVALUATED_BEHAVIOUR_PROXY"
+    }
+  ],
+  "source_day_utc": "2026-12-01",
+  "status": "EVENT_PROXIES_EXPLORATORY",
+  "study": "09L v0.8.8 retrospective FIRST OBSERVED liquidation message event behaviour",
+  "symbol": "BTCUSDT",
+  "trade_sources": {
+    "btc_trades": 2330071,
+    "gzip_bytes": 63605643,
+    "gzip_sha256": "d8313be4ff005bb10dddc449d0a983952bca88ff35743995af58096d2357b09c",
+    "invalid": 0,
+    "kind": "individual_aggressive_trades",
+    "nonmonotonic_capture": 0,
+    "rows_all_symbols": 2330071,
+    "status": "OK",
+    "url": "https://datasets.tardis.dev/v1/bybit/trades/2026/12/01/BTCUSDT.csv.gz"
+  },
+  "trading_canon_unchanged": true,
+  "valid_behaviour_labels": 3,
+  "venue": "bybit"
+}
