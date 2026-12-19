@@ -1,0 +1,18 @@
+name: P1 cross asset weekly extension
+on:
+  push:
+    branches: ['research/p1-thanksgiving-cross-asset-v1']
+    paths: ['research/p1_cross_asset_weekly_extension.py','.github/workflows/p1-cross-asset-weekly-extension.yml']
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python research/p1_cross_asset_weekly_extension.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: weekly-extension
+          path: weekly-extension.json
