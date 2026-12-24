@@ -1,8 +1,8 @@
 {
   "schema": "indicator-sources-v1",
-  "run_id": "20261224T001516633519Z",
-  "started_at": "2026-12-24T00:15:16.633519+00:00",
-  "finished_at": "2026-12-24T00:23:43.947285+00:00",
+  "run_id": "20261224T112519743890Z",
+  "started_at": "2026-12-24T11:25:19.743890+00:00",
+  "finished_at": "2026-12-24T11:30:59.284641+00:00",
   "sequential": true,
   "research_only": true,
   "last_good_is_not_current": true,
@@ -11,131 +11,133 @@
     {
       "key": "BTC_funding",
       "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=BTC-USDT-SWAP&limit=100",
-      "started_at": "2026-12-24T00:15:16.633868+00:00",
+      "started_at": "2026-12-24T11:25:19.744213+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BTC_funding.raw",
-      "sha256": "45001451383c63032f93cd6d08512762ec0864b0da0d3db5b92b5d4008b263c8",
-      "retrieved_at": "2026-12-24T00:15:16.914864+00:00",
+      "sha256": "f93cd9a64f486cad3738a583abe56c6a14d9e738573a08bff1cca8229c159b13",
+      "retrieved_at": "2026-12-24T11:25:19.927467+00:00",
       "value": {
-        "observed_at": "2026-12-24T00:00:00+00:00",
-        "realized_percent_per_period": 0.00648137298068,
+        "observed_at": "2026-12-24T08:00:00+00:00",
+        "realized_percent_per_period": 0.00307730378773,
         "venue": "OKX",
         "instId": "BTC-USDT-SWAP"
       },
-      "finished_at": "2026-12-24T00:15:16.915536+00:00"
+      "finished_at": "2026-12-24T11:25:19.927995+00:00"
     },
     {
       "key": "BTC_oi",
       "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=1H",
-      "started_at": "2026-12-24T00:15:16.915560+00:00",
+      "started_at": "2026-12-24T11:25:19.928018+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "pagination_urls": [
         "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=1H",
-        "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=1H&end=1797714000000"
+        "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=BTC-USDT-SWAP&period=1H&end=1797753600000"
       ],
       "stored_payload": "MERGED_PROVIDER_PAGES",
       "raw_file": "BTC_oi.raw",
-      "sha256": "1d1794f8a8f2100439f6cd4e71e77560fa4be13f56baccab0d91fddb5917c775",
-      "retrieved_at": "2026-12-24T00:15:17.374436+00:00",
+      "sha256": "3bbb0bf1e1292180a7cf2f2caa72079e20c1e6ebc8fb7ad5f02bb7f42d24398c",
+      "retrieved_at": "2026-12-24T11:25:20.266972+00:00",
       "value": {
-        "observed_at": "2026-12-23T23:00:00+00:00",
-        "bucket_end": "2026-12-24T00:00:00+00:00",
+        "observed_at": "2026-12-24T10:00:00+00:00",
+        "bucket_end": "2026-12-24T11:00:00+00:00",
         "closed_bucket": true,
         "timestamp_semantics": "HISTORICAL_HOURLY_BUCKET_NOT_EXACT_INSTANT_QUOTE",
         "venue": "OKX",
         "market": "PERPETUAL",
-        "contracts": 3267775.4900000175,
-        "coins": 32677.754900000175,
-        "usd": 1536851151.8244584,
+        "contracts": 3306684.4300000193,
+        "coins": 33066.84430000019,
+        "usd": 1594992461.5482295,
         "baseline_120h": {
-          "observed_at": "2026-12-18T23:00:00+00:00",
-          "contracts": 3083972.330000011,
-          "delta_contracts_pct": 5.959948414971872,
-          "delta_usd_pct": 8.988083972249349
+          "observed_at": "2026-12-19T10:00:00+00:00",
+          "contracts": 3258306.3700000113,
+          "delta_contracts_pct": 1.4847609311830157,
+          "delta_usd_pct": 3.9013878701430915
         },
         "baseline_status": "EXACT",
         "not_directional_long_short": true
       },
-      "finished_at": "2026-12-24T00:15:17.375162+00:00"
+      "finished_at": "2026-12-24T11:25:20.267576+00:00"
     },
     {
       "key": "BTC_spot_cvd",
       "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=BTC&instType=SPOT&period=1H",
-      "started_at": "2026-12-24T00:15:17.375182+00:00",
+      "started_at": "2026-12-24T11:25:20.267596+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BTC_spot_cvd.raw",
-      "sha256": "4b1849f4fde2306a09c6ec74384e7116b1e9f3d2710fd209243c5343a1a46304",
-      "retrieved_at": "2026-12-24T00:15:17.613164+00:00",
+      "sha256": "feb553860c718be0aea6d089cda1e6d1cb247b4502497319f5db1ab2915cc015",
+      "retrieved_at": "2026-12-24T11:25:20.422836+00:00",
       "value": {
-        "observed_at": "2026-12-24T00:00:00+00:00",
-        "window_start": "2026-12-23T00:00:00+00:00",
-        "window_end": "2026-12-24T00:00:00+00:00",
+        "observed_at": "2026-12-24T11:00:00+00:00",
+        "window_start": "2026-12-23T11:00:00+00:00",
+        "window_end": "2026-12-24T11:00:00+00:00",
         "market": "SPOT",
         "venue": "OKX",
         "unit": "base_asset",
-        "buy": 4507.7189,
-        "sell": 4991.2363,
-        "delta": -483.5173999999997,
+        "buy": 4170.7527,
+        "sell": 4152.7413,
+        "delta": 18.01140000000032,
         "cvd_definition": "sum(buy-sell), reset at window_start",
         "closed_hours": 24,
         "not_global_flow": true
       },
-      "finished_at": "2026-12-24T00:15:17.614316+00:00"
+      "finished_at": "2026-12-24T11:25:20.423778+00:00"
     },
     {
       "key": "BTC_options",
       "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=BTC&kind=option",
-      "started_at": "2026-12-24T00:15:17.614335+00:00",
+      "started_at": "2026-12-24T11:25:20.423797+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BTC_options.raw",
-      "sha256": "37baea3841873c316340ea7b5eea85925ac92da06d23e40896710280cd3f04f5",
-      "retrieved_at": "2026-12-24T00:15:17.801519+00:00",
+      "sha256": "b24f3063b89b62637f932d115dcbaec50461a28c282ef85fe7b033df6e90c9a5",
+      "retrieved_at": "2026-12-24T11:25:20.859942+00:00",
       "value": {
-        "observed_at": "2026-12-24T00:15:15.483000+00:00",
+        "observed_at": "2026-12-24T11:25:20.024000+00:00",
         "venue": "Deribit",
-        "instruments": 984,
-        "put_oi": 201810.00000000015,
-        "call_oi": 290095.39999999956,
-        "put_call_oi_ratio": 0.6956677010390391,
+        "instruments": 1042,
+        "put_oi": 200971.90000000017,
+        "call_oi": 290190.9999999996,
+        "put_call_oi_ratio": 0.6925504236864701,
         "expiry_oi": {
-          "2027-03-26T08:00:00+00:00": 89824.99999999999,
-          "2027-06-25T08:00:00+00:00": 36417.9,
-          "2026-12-25T08:00:00+00:00": 195531.0000000001,
-          "2026-12-24T08:00:00+00:00": 2661.6,
-          "2027-01-29T08:00:00+00:00": 81949.59999999995,
-          "2026-12-27T08:00:00+00:00": 67.79999999999998,
-          "2026-12-26T08:00:00+00:00": 867.1999999999999,
-          "2027-02-26T08:00:00+00:00": 28091.700000000004,
-          "2027-09-24T08:00:00+00:00": 39947.99999999999,
-          "2027-01-08T08:00:00+00:00": 3366.899999999999,
-          "2027-01-01T08:00:00+00:00": 13178.699999999999
+          "2027-01-15T08:00:00+00:00": 0.0,
+          "2027-03-26T08:00:00+00:00": 89990.49999999997,
+          "2026-12-28T08:00:00+00:00": 0.0,
+          "2027-12-31T08:00:00+00:00": 0.0,
+          "2027-06-25T08:00:00+00:00": 36443.3,
+          "2026-12-25T08:00:00+00:00": 195157.10000000012,
+          "2027-01-29T08:00:00+00:00": 82448.79999999999,
+          "2026-12-27T08:00:00+00:00": 757.1,
+          "2026-12-26T08:00:00+00:00": 1285.6,
+          "2027-02-26T08:00:00+00:00": 28564.2,
+          "2027-09-24T08:00:00+00:00": 39953.89999999999,
+          "2027-01-08T08:00:00+00:00": 3338.5999999999995,
+          "2027-01-01T08:00:00+00:00": 13223.800000000001
         },
         "mark_iv_chain_saved": true,
         "iv_skew": {
           "method": "MODEL_BLACK76_UNDISCOUNTED_FORWARD_DELTA_MARK_IV; delta-linear legs; maturity-total-variance interpolation; no extrapolation",
           "quality": "MODEL_ESTIMATE_NOT_PROVIDER_QUOTED_SKEW",
           "two_sided_positive_oi_filter": true,
-          "valid_expiries": 11,
+          "valid_expiries": 10,
           "tenors": {
             "7d": {
-              "atm_iv_percent": 55.41104868325155,
-              "put25_iv_percent": 59.94246291285064,
-              "call25_iv_percent": 54.27711882958016,
-              "put_minus_call_25d_pp": 5.665344083270476
+              "atm_iv_percent": 54.65646067548714,
+              "put25_iv_percent": 59.11866302908694,
+              "call25_iv_percent": 53.87100296871918,
+              "put_minus_call_25d_pp": 5.247660060367757
             },
             "30d": {
-              "atm_iv_percent": 60.05437061941803,
-              "put25_iv_percent": 66.2730660710901,
-              "call25_iv_percent": 56.54551641580772,
-              "put_minus_call_25d_pp": 9.727549655282381
+              "atm_iv_percent": 58.990592831792746,
+              "put25_iv_percent": 65.05361024672864,
+              "call25_iv_percent": 55.9132977951179,
+              "put_minus_call_25d_pp": 9.14031245161074
             }
           }
         },
@@ -143,44 +145,44 @@
         "gamma_status": "DEALER_POSITION_SIGN_UNOBSERVABLE",
         "not_dealer_gex": true
       },
-      "finished_at": "2026-12-24T00:15:17.829880+00:00"
+      "finished_at": "2026-12-24T11:25:20.883090+00:00"
     },
     {
       "key": "BTC_4H",
       "url": "https://www.okx.com/api/v5/market/candles?instId=BTC-USDT-SWAP&bar=4H&limit=100",
-      "started_at": "2026-12-24T00:15:17.829905+00:00",
+      "started_at": "2026-12-24T11:25:20.883115+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BTC_4H.raw",
-      "sha256": "086821f76945bcd4cd221fdacfefb5840d0cb2d155a691f0d7d239ce52336f13",
-      "retrieved_at": "2026-12-24T00:15:18.028752+00:00",
+      "sha256": "072339761dbdb8aa766f1365ed15fc6479e49bfe4edda5c28e80957e43e750dd",
+      "retrieved_at": "2026-12-24T11:25:21.032546+00:00",
       "value": {
-        "observed_at": "2026-12-24T00:00:00+00:00",
-        "bar_open": "2026-12-23T20:00:00+00:00",
-        "bar_close": "2026-12-24T00:00:00+00:00",
+        "observed_at": "2026-12-24T08:00:00+00:00",
+        "bar_open": "2026-12-24T04:00:00+00:00",
+        "bar_close": "2026-12-24T08:00:00+00:00",
         "closed": true,
-        "open": 47073.9,
-        "high": 47350.0,
-        "low": 46815.0,
-        "close": 47044.4,
-        "volume_contracts": 1319709.99,
+        "open": 47146.8,
+        "high": 47975.7,
+        "low": 47112.3,
+        "close": 47800.5,
+        "volume_contracts": 2290906.43,
         "market": "PERPETUAL",
         "venue": "OKX",
         "not_indicator_signal": true
       },
-      "finished_at": "2026-12-24T00:15:18.029794+00:00"
+      "finished_at": "2026-12-24T11:25:21.033439+00:00"
     },
     {
       "key": "BTC_1Dutc",
       "url": "https://www.okx.com/api/v5/market/candles?instId=BTC-USDT-SWAP&bar=1Dutc&limit=100",
-      "started_at": "2026-12-24T00:15:18.029810+00:00",
+      "started_at": "2026-12-24T11:25:21.033456+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BTC_1Dutc.raw",
-      "sha256": "eb75e99422049cdd5b7acb62e5d2ac34760ac7507fa0fd33811cea70a05f9dfe",
-      "retrieved_at": "2026-12-24T00:15:18.241839+00:00",
+      "sha256": "c23d8f86cf3acc74d0c9942a4838a45c5a6ef4deedbef43ded2670c545f00000",
+      "retrieved_at": "2026-12-24T11:25:21.202161+00:00",
       "value": {
         "observed_at": "2026-12-24T00:00:00+00:00",
         "bar_open": "2026-12-23T00:00:00+00:00",
@@ -195,136 +197,138 @@
         "venue": "OKX",
         "not_indicator_signal": true
       },
-      "finished_at": "2026-12-24T00:15:18.242261+00:00"
+      "finished_at": "2026-12-24T11:25:21.202548+00:00"
     },
     {
       "key": "ETH_funding",
       "url": "https://www.okx.com/api/v5/public/funding-rate-history?instId=ETH-USDT-SWAP&limit=100",
-      "started_at": "2026-12-24T00:15:18.242278+00:00",
+      "started_at": "2026-12-24T11:25:21.202564+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "ETH_funding.raw",
-      "sha256": "f9486c9973487b9f756c138a52c33012235aa665fac3ce67f3d9961dc858cf51",
-      "retrieved_at": "2026-12-24T00:15:18.486506+00:00",
+      "sha256": "f29cefb1252fd6e436562f46c97c69d1c8121adcec112bb3c5a8660fad4b16b3",
+      "retrieved_at": "2026-12-24T11:25:21.358770+00:00",
       "value": {
-        "observed_at": "2026-12-24T00:00:00+00:00",
-        "realized_percent_per_period": 0.01,
+        "observed_at": "2026-12-24T08:00:00+00:00",
+        "realized_percent_per_period": 0.007191590552919999,
         "venue": "OKX",
         "instId": "ETH-USDT-SWAP"
       },
-      "finished_at": "2026-12-24T00:15:18.487048+00:00"
+      "finished_at": "2026-12-24T11:25:21.359194+00:00"
     },
     {
       "key": "ETH_oi",
       "url": "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=ETH-USDT-SWAP&period=1H",
-      "started_at": "2026-12-24T00:15:18.487065+00:00",
+      "started_at": "2026-12-24T11:25:21.359211+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "pagination_urls": [
         "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=ETH-USDT-SWAP&period=1H",
-        "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=ETH-USDT-SWAP&period=1H&end=1797714000000"
+        "https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history?instId=ETH-USDT-SWAP&period=1H&end=1797753600000"
       ],
       "stored_payload": "MERGED_PROVIDER_PAGES",
       "raw_file": "ETH_oi.raw",
-      "sha256": "bf0b3259f42d93376e287a6ad7503da7a9fdb56a2b778bfb5f2d9565c244b5a5",
-      "retrieved_at": "2026-12-24T00:15:18.948551+00:00",
+      "sha256": "8101cd5d0f7626e50dfa6d9f39f0fe4c9dc6721abaedc90be8048377cbce4408",
+      "retrieved_at": "2026-12-24T11:25:21.689341+00:00",
       "value": {
-        "observed_at": "2026-12-23T23:00:00+00:00",
-        "bucket_end": "2026-12-24T00:00:00+00:00",
+        "observed_at": "2026-12-24T10:00:00+00:00",
+        "bucket_end": "2026-12-24T11:00:00+00:00",
         "closed_bucket": true,
         "timestamp_semantics": "HISTORICAL_HOURLY_BUCKET_NOT_EXACT_INSTANT_QUOTE",
         "venue": "OKX",
         "market": "PERPETUAL",
-        "contracts": 6489808.160000012,
-        "coins": 648980.8160000013,
-        "usd": 989552968.620482,
+        "contracts": 7093601.1200000085,
+        "coins": 709360.1120000009,
+        "usd": 1111943256.3633614,
         "baseline_120h": {
-          "observed_at": "2026-12-18T23:00:00+00:00",
-          "contracts": 7365650.83000001,
-          "delta_contracts_pct": -11.890906726568208,
-          "delta_usd_pct": -11.329146706885707
+          "observed_at": "2026-12-19T10:00:00+00:00",
+          "contracts": 7362259.420000008,
+          "delta_contracts_pct": -3.6491284084634867,
+          "delta_usd_pct": -3.662649181386557
         },
         "baseline_status": "EXACT",
         "not_directional_long_short": true
       },
-      "finished_at": "2026-12-24T00:15:18.949273+00:00"
+      "finished_at": "2026-12-24T11:25:21.689920+00:00"
     },
     {
       "key": "ETH_spot_cvd",
       "url": "https://www.okx.com/api/v5/rubik/stat/taker-volume?ccy=ETH&instType=SPOT&period=1H",
-      "started_at": "2026-12-24T00:15:18.949294+00:00",
+      "started_at": "2026-12-24T11:25:21.689936+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "ETH_spot_cvd.raw",
-      "sha256": "5c4b730ca5bfafa49cdde2ce7752edab6c6732b3f623219a5c36c1686a94f03b",
-      "retrieved_at": "2026-12-24T00:15:19.169204+00:00",
+      "sha256": "66f8e2c7942154c9003817fb98be0779e094c7ae2430bcb3106de8663a823539",
+      "retrieved_at": "2026-12-24T11:25:21.850283+00:00",
       "value": {
-        "observed_at": "2026-12-24T00:00:00+00:00",
-        "window_start": "2026-12-23T00:00:00+00:00",
-        "window_end": "2026-12-24T00:00:00+00:00",
+        "observed_at": "2026-12-24T11:00:00+00:00",
+        "window_start": "2026-12-23T11:00:00+00:00",
+        "window_end": "2026-12-24T11:00:00+00:00",
         "market": "SPOT",
         "venue": "OKX",
         "unit": "base_asset",
-        "buy": 52853.4487,
-        "sell": 55886.1449,
-        "delta": -3032.6961999999985,
+        "buy": 54434.5489,
+        "sell": 50393.9554,
+        "delta": 4040.5935000000027,
         "cvd_definition": "sum(buy-sell), reset at window_start",
         "closed_hours": 24,
         "not_global_flow": true
       },
-      "finished_at": "2026-12-24T00:15:19.170398+00:00"
+      "finished_at": "2026-12-24T11:25:21.851283+00:00"
     },
     {
       "key": "ETH_options",
       "url": "https://www.deribit.com/api/v2/public/get_book_summary_by_currency?currency=ETH&kind=option",
-      "started_at": "2026-12-24T00:15:19.170418+00:00",
+      "started_at": "2026-12-24T11:25:21.851303+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "ETH_options.raw",
-      "sha256": "bae15aecbd42a5712ff01d1ae5f2aa160572baddc73ffe249be1ee101be0b5d2",
-      "retrieved_at": "2026-12-24T00:15:19.327994+00:00",
+      "sha256": "ef14e4aa424511369f5f18a395514000806fa2a124ce14ce440443f882691484",
+      "retrieved_at": "2026-12-24T11:25:22.166074+00:00",
       "value": {
-        "observed_at": "2026-12-24T00:15:17.227000+00:00",
+        "observed_at": "2026-12-24T11:25:21.485000+00:00",
         "venue": "Deribit",
-        "instruments": 756,
-        "put_oi": 706146.0,
-        "call_oi": 1227293.0,
-        "put_call_oi_ratio": 0.5753687179833993,
+        "instruments": 804,
+        "put_oi": 696972.0,
+        "call_oi": 1210818.0,
+        "put_call_oi_ratio": 0.575620778680198,
         "expiry_oi": {
-          "2027-01-01T08:00:00+00:00": 62238.0,
-          "2027-01-08T08:00:00+00:00": 23673.0,
-          "2026-12-25T08:00:00+00:00": 869224.0,
-          "2027-01-29T08:00:00+00:00": 329416.0,
-          "2027-02-26T08:00:00+00:00": 49802.0,
-          "2027-09-24T08:00:00+00:00": 112775.0,
-          "2026-12-26T08:00:00+00:00": 7405.0,
-          "2026-12-27T08:00:00+00:00": 635.0,
-          "2027-06-25T08:00:00+00:00": 165988.0,
-          "2027-03-26T08:00:00+00:00": 287326.0,
-          "2026-12-24T08:00:00+00:00": 24957.0
+          "2027-01-01T08:00:00+00:00": 62002.0,
+          "2027-01-08T08:00:00+00:00": 25246.0,
+          "2026-12-25T08:00:00+00:00": 863899.0,
+          "2026-12-28T08:00:00+00:00": 0.0,
+          "2027-01-29T08:00:00+00:00": 329641.0,
+          "2027-02-26T08:00:00+00:00": 50375.0,
+          "2027-12-31T08:00:00+00:00": 0.0,
+          "2027-09-24T08:00:00+00:00": 112926.0,
+          "2026-12-26T08:00:00+00:00": 7744.0,
+          "2026-12-27T08:00:00+00:00": 3026.0,
+          "2027-06-25T08:00:00+00:00": 165541.0,
+          "2027-03-26T08:00:00+00:00": 287390.0,
+          "2027-01-15T08:00:00+00:00": 0.0
         },
         "mark_iv_chain_saved": true,
         "iv_skew": {
           "method": "MODEL_BLACK76_UNDISCOUNTED_FORWARD_DELTA_MARK_IV; delta-linear legs; maturity-total-variance interpolation; no extrapolation",
           "quality": "MODEL_ESTIMATE_NOT_PROVIDER_QUOTED_SKEW",
           "two_sided_positive_oi_filter": true,
-          "valid_expiries": 11,
+          "valid_expiries": 10,
           "tenors": {
             "7d": {
-              "atm_iv_percent": 61.0146333034434,
-              "put25_iv_percent": 66.14366492715877,
-              "call25_iv_percent": 61.78135365769054,
-              "put_minus_call_25d_pp": 4.362311269468229
+              "atm_iv_percent": 60.209106383680464,
+              "put25_iv_percent": 64.31938708631151,
+              "call25_iv_percent": 61.89026073149121,
+              "put_minus_call_25d_pp": 2.4291263548202977
             },
             "30d": {
-              "atm_iv_percent": 65.20238888510808,
-              "put25_iv_percent": 70.07081009575306,
-              "call25_iv_percent": 64.0974250444011,
-              "put_minus_call_25d_pp": 5.973385051351954
+              "atm_iv_percent": 64.76121140828734,
+              "put25_iv_percent": 69.70584051362178,
+              "call25_iv_percent": 64.3518519353713,
+              "put_minus_call_25d_pp": 5.35398857825048
             }
           }
         },
@@ -332,44 +336,44 @@
         "gamma_status": "DEALER_POSITION_SIGN_UNOBSERVABLE",
         "not_dealer_gex": true
       },
-      "finished_at": "2026-12-24T00:15:19.347558+00:00"
+      "finished_at": "2026-12-24T11:25:22.181653+00:00"
     },
     {
       "key": "ETH_4H",
       "url": "https://www.okx.com/api/v5/market/candles?instId=ETH-USDT-SWAP&bar=4H&limit=100",
-      "started_at": "2026-12-24T00:15:19.347578+00:00",
+      "started_at": "2026-12-24T11:25:22.181679+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "ETH_4H.raw",
-      "sha256": "5845af96094dd49bff587d8c8dcaea6ad448df2f49739104abca46668a540bb5",
-      "retrieved_at": "2026-12-24T00:15:19.549242+00:00",
+      "sha256": "f81c192b4cd24595300bc349e8d8fd360ab1b9c8086175424f814921530ac80a",
+      "retrieved_at": "2026-12-24T11:25:22.341902+00:00",
       "value": {
-        "observed_at": "2026-12-24T00:00:00+00:00",
-        "bar_open": "2026-12-23T20:00:00+00:00",
-        "bar_close": "2026-12-24T00:00:00+00:00",
+        "observed_at": "2026-12-24T08:00:00+00:00",
+        "bar_open": "2026-12-24T04:00:00+00:00",
+        "bar_close": "2026-12-24T08:00:00+00:00",
         "closed": true,
-        "open": 1514.96,
-        "high": 1538.8,
-        "low": 1511.03,
-        "close": 1525.63,
-        "volume_contracts": 4822549.3,
+        "open": 1529.08,
+        "high": 1556.17,
+        "low": 1527.44,
+        "close": 1553.54,
+        "volume_contracts": 5172358.8,
         "market": "PERPETUAL",
         "venue": "OKX",
         "not_indicator_signal": true
       },
-      "finished_at": "2026-12-24T00:15:19.550062+00:00"
+      "finished_at": "2026-12-24T11:25:22.342618+00:00"
     },
     {
       "key": "ETH_1Dutc",
       "url": "https://www.okx.com/api/v5/market/candles?instId=ETH-USDT-SWAP&bar=1Dutc&limit=100",
-      "started_at": "2026-12-24T00:15:19.550079+00:00",
+      "started_at": "2026-12-24T11:25:22.342634+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "ETH_1Dutc.raw",
-      "sha256": "86a9dc7e63b77a577914e3d7fcd986ee3024e700cdd2e2801f39ca4c19a8510a",
-      "retrieved_at": "2026-12-24T00:15:19.790627+00:00",
+      "sha256": "25ebeea9bd89791794e145bf6aff390293f7bb1e66859e09e5a200420a62bbfe",
+      "retrieved_at": "2026-12-24T11:25:22.511244+00:00",
       "value": {
         "observed_at": "2026-12-24T00:00:00+00:00",
         "bar_open": "2026-12-23T00:00:00+00:00",
@@ -384,18 +388,18 @@
         "venue": "OKX",
         "not_indicator_signal": true
       },
-      "finished_at": "2026-12-24T00:15:19.791076+00:00"
+      "finished_at": "2026-12-24T11:25:22.511666+00:00"
     },
     {
       "key": "FRED_DGS2",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS2&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:19.791094+00:00",
+      "started_at": "2026-12-24T11:25:22.511682+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_DGS2.raw",
       "sha256": "6acdc8edb3364c1d32080ecbc6cce0d461ab7b9df714159698a68d3b85ab4ddf",
-      "retrieved_at": "2026-12-24T00:15:20.320098+00:00",
+      "retrieved_at": "2026-12-24T11:25:22.595017+00:00",
       "value": {
         "observed_at_date": "2026-12-22",
         "value": 4.85,
@@ -418,18 +422,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 2
       },
-      "finished_at": "2026-12-24T00:15:20.320855+00:00"
+      "finished_at": "2026-12-24T11:25:22.595635+00:00"
     },
     {
       "key": "FRED_DGS10",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:20.320872+00:00",
+      "started_at": "2026-12-24T11:25:22.595650+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_DGS10.raw",
       "sha256": "38c342967cf8c81ecbfe45113f51b144f596c3eae18ae9c162f6a9a512365d85",
-      "retrieved_at": "2026-12-24T00:15:20.694129+00:00",
+      "retrieved_at": "2026-12-24T11:25:22.644949+00:00",
       "value": {
         "observed_at_date": "2026-12-22",
         "value": 5.02,
@@ -452,18 +456,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 2
       },
-      "finished_at": "2026-12-24T00:15:20.694799+00:00"
+      "finished_at": "2026-12-24T11:25:22.645512+00:00"
     },
     {
       "key": "FRED_DFII10",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFII10&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:20.694814+00:00",
+      "started_at": "2026-12-24T11:25:22.645527+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_DFII10.raw",
       "sha256": "4ab82fc09e4508b63f64b56e5a8f97deec918df7cbb3eedb5cbecee67e000560",
-      "retrieved_at": "2026-12-24T00:15:21.053702+00:00",
+      "retrieved_at": "2026-12-24T11:25:22.711201+00:00",
       "value": {
         "observed_at_date": "2026-12-22",
         "value": 2.86,
@@ -486,18 +490,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 2
       },
-      "finished_at": "2026-12-24T00:15:21.054369+00:00"
+      "finished_at": "2026-12-24T11:25:22.711760+00:00"
     },
     {
       "key": "FRED_DTWEXBGS",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:21.054406+00:00",
+      "started_at": "2026-12-24T11:25:22.711775+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_DTWEXBGS.raw",
       "sha256": "1724e340d9da5cf36f5200d9c2ed24ff2202e42b9bcbd8aa568201ad1887ad0c",
-      "retrieved_at": "2026-12-24T00:15:21.326616+00:00",
+      "retrieved_at": "2026-12-24T11:25:22.766124+00:00",
       "value": {
         "observed_at_date": "2026-12-18",
         "value": 125.8799,
@@ -520,18 +524,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 6
       },
-      "finished_at": "2026-12-24T00:15:21.327309+00:00"
+      "finished_at": "2026-12-24T11:25:22.766731+00:00"
     },
     {
       "key": "FRED_BAMLH0A0HYM2",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:21.327330+00:00",
+      "started_at": "2026-12-24T11:25:22.766751+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_BAMLH0A0HYM2.raw",
       "sha256": "ae8c7b7a1fff59db78a865132cd7d8417b14f520edc0f93cd6aa63263879873a",
-      "retrieved_at": "2026-12-24T00:15:21.655299+00:00",
+      "retrieved_at": "2026-12-24T11:25:22.963909+00:00",
       "value": {
         "observed_at_date": "2026-12-22",
         "value": 3.58,
@@ -554,18 +558,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 2
       },
-      "finished_at": "2026-12-24T00:15:21.656001+00:00"
+      "finished_at": "2026-12-24T11:25:22.964483+00:00"
     },
     {
       "key": "FRED_NFCI",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=NFCI&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:21.656021+00:00",
+      "started_at": "2026-12-24T11:25:22.964499+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_NFCI.raw",
       "sha256": "6a9150ff383642bd2aefe8d988ac3cc5ae0f978b2abebc39f7a867cd67f9b6cf",
-      "retrieved_at": "2026-12-24T00:15:21.959220+00:00",
+      "retrieved_at": "2026-12-24T11:25:23.183791+00:00",
       "value": {
         "observed_at_date": "2026-12-18",
         "value": -0.438,
@@ -585,18 +589,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 6
       },
-      "finished_at": "2026-12-24T00:15:21.959447+00:00"
+      "finished_at": "2026-12-24T11:25:23.183983+00:00"
     },
     {
       "key": "FRED_ANFCI",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=ANFCI&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:21.959466+00:00",
+      "started_at": "2026-12-24T11:25:23.184005+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_ANFCI.raw",
       "sha256": "1c20ffe8706efeac9ed5e84ee370447ccd5e1c38c9b32026776d6389c0446f67",
-      "retrieved_at": "2026-12-24T00:15:22.437228+00:00",
+      "retrieved_at": "2026-12-24T11:25:23.568137+00:00",
       "value": {
         "observed_at_date": "2026-12-18",
         "value": -0.443,
@@ -616,18 +620,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 6
       },
-      "finished_at": "2026-12-24T00:15:22.437522+00:00"
+      "finished_at": "2026-12-24T11:25:23.568356+00:00"
     },
     {
       "key": "FRED_WALCL",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:22.437539+00:00",
+      "started_at": "2026-12-24T11:25:23.568377+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_WALCL.raw",
       "sha256": "10349ad06b891b85a048d3302b6b0366b0187b1835696a1b7f578d65935c64d2",
-      "retrieved_at": "2026-12-24T00:15:22.593439+00:00",
+      "retrieved_at": "2026-12-24T11:25:23.619840+00:00",
       "value": {
         "observed_at_date": "2026-12-16",
         "value": 6749679.0,
@@ -647,18 +651,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 8
       },
-      "finished_at": "2026-12-24T00:15:22.593650+00:00"
+      "finished_at": "2026-12-24T11:25:23.620049+00:00"
     },
     {
       "key": "FRED_WTREGEN",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WTREGEN&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:22.593669+00:00",
+      "started_at": "2026-12-24T11:25:23.620068+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_WTREGEN.raw",
       "sha256": "f8d706196f374b10c587c8522fa62ed5ef992d32642114e221476d08d675dcc4",
-      "retrieved_at": "2026-12-24T00:15:22.816003+00:00",
+      "retrieved_at": "2026-12-24T11:25:23.805572+00:00",
       "value": {
         "observed_at_date": "2026-12-16",
         "value": 849676.0,
@@ -678,18 +682,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 8
       },
-      "finished_at": "2026-12-24T00:15:22.816213+00:00"
+      "finished_at": "2026-12-24T11:25:23.805761+00:00"
     },
     {
       "key": "FRED_RRPONTSYD",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=RRPONTSYD&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:22.816230+00:00",
+      "started_at": "2026-12-24T11:25:23.805777+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_RRPONTSYD.raw",
       "sha256": "963802c99c949eff9e8e9017388bdd9411a8cd545df1deeba370b52adf57da71",
-      "retrieved_at": "2026-12-24T00:15:22.933715+00:00",
+      "retrieved_at": "2026-12-24T11:25:24.003201+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 1.415,
@@ -712,18 +716,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 1
       },
-      "finished_at": "2026-12-24T00:15:22.934394+00:00"
+      "finished_at": "2026-12-24T11:25:24.003809+00:00"
     },
     {
       "key": "FRED_WRESBAL",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WRESBAL&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:22.934418+00:00",
+      "started_at": "2026-12-24T11:25:24.003827+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_WRESBAL.raw",
       "sha256": "5c12a04587b0ccbdbe8e96b8c66318727f0193786bb2f69395fbf2f907747abd",
-      "retrieved_at": "2026-12-24T00:15:23.038352+00:00",
+      "retrieved_at": "2026-12-24T11:25:24.159498+00:00",
       "value": {
         "observed_at_date": "2026-12-16",
         "value": 2995713.0,
@@ -743,18 +747,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 8
       },
-      "finished_at": "2026-12-24T00:15:23.038636+00:00"
+      "finished_at": "2026-12-24T11:25:24.159688+00:00"
     },
     {
       "key": "FRED_CPIAUCSL",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:23.038655+00:00",
+      "started_at": "2026-12-24T11:25:24.159705+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_CPIAUCSL.raw",
       "sha256": "2229d587a7fe0c420628f8918c4b775961ba54df4cf9b0f6dc3c9609fef43842",
-      "retrieved_at": "2026-12-24T00:15:23.339350+00:00",
+      "retrieved_at": "2026-12-24T11:25:24.373772+00:00",
       "value": {
         "observed_at_date": "2026-11-01",
         "value": 337.196,
@@ -774,18 +778,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 53
       },
-      "finished_at": "2026-12-24T00:15:23.339491+00:00"
+      "finished_at": "2026-12-24T11:25:24.373887+00:00"
     },
     {
       "key": "FRED_CPILFESL",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:23.339506+00:00",
+      "started_at": "2026-12-24T11:25:24.373907+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_CPILFESL.raw",
       "sha256": "780413a1d42f7fb43c7f06e35d23b4a189ebe4f851db5cad48b13a6ee924e4ea",
-      "retrieved_at": "2026-12-24T00:15:23.594363+00:00",
+      "retrieved_at": "2026-12-24T11:25:24.554804+00:00",
       "value": {
         "observed_at_date": "2026-11-01",
         "value": 340.732,
@@ -805,18 +809,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 53
       },
-      "finished_at": "2026-12-24T00:15:23.594520+00:00"
+      "finished_at": "2026-12-24T11:25:24.554912+00:00"
     },
     {
       "key": "FRED_PCEPI",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPI&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:23.594540+00:00",
+      "started_at": "2026-12-24T11:25:24.554930+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_PCEPI.raw",
       "sha256": "d7e5b9fc89fc80fbc514120e0a80e3aff2c193abd0c233ad5dd17a0351291166",
-      "retrieved_at": "2026-12-24T00:15:24.020504+00:00",
+      "retrieved_at": "2026-12-24T11:25:24.614173+00:00",
       "value": {
         "observed_at_date": "2026-11-01",
         "value": 132.847,
@@ -836,18 +840,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 53
       },
-      "finished_at": "2026-12-24T00:15:24.020622+00:00"
+      "finished_at": "2026-12-24T11:25:24.614324+00:00"
     },
     {
       "key": "FRED_PCEPILFE",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PCEPILFE&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:24.020638+00:00",
+      "started_at": "2026-12-24T11:25:24.614344+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_PCEPILFE.raw",
       "sha256": "2ea949753aab312b554db9f05e3b22b543bf4bd6ff7b6089345f0731f101f5c1",
-      "retrieved_at": "2026-12-24T00:15:24.283599+00:00",
+      "retrieved_at": "2026-12-24T11:25:24.797160+00:00",
       "value": {
         "observed_at_date": "2026-11-01",
         "value": 131.71,
@@ -867,18 +871,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 53
       },
-      "finished_at": "2026-12-24T00:15:24.283706+00:00"
+      "finished_at": "2026-12-24T11:25:24.797298+00:00"
     },
     {
       "key": "FRED_INDPRO",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDPRO&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:24.283724+00:00",
+      "started_at": "2026-12-24T11:25:24.797316+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_INDPRO.raw",
       "sha256": "cf4f2c955e44de5103ee707eaff691074a1f5ab1edade7622897088565d76603",
-      "retrieved_at": "2026-12-24T00:15:24.537558+00:00",
+      "retrieved_at": "2026-12-24T11:25:24.997830+00:00",
       "value": {
         "observed_at_date": "2026-11-01",
         "value": 102.2902,
@@ -898,18 +902,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 53
       },
-      "finished_at": "2026-12-24T00:15:24.537664+00:00"
+      "finished_at": "2026-12-24T11:25:24.997970+00:00"
     },
     {
       "key": "FRED_PAYEMS",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:24.537689+00:00",
+      "started_at": "2026-12-24T11:25:24.997990+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_PAYEMS.raw",
       "sha256": "99a200d943980797cf7eac6ce5591893ac5af62c9097e589f3f7362a2b97f839",
-      "retrieved_at": "2026-12-24T00:15:24.771490+00:00",
+      "retrieved_at": "2026-12-24T11:25:25.319411+00:00",
       "value": {
         "observed_at_date": "2026-11-01",
         "value": 159209.0,
@@ -929,18 +933,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 53
       },
-      "finished_at": "2026-12-24T00:15:24.771598+00:00"
+      "finished_at": "2026-12-24T11:25:25.319521+00:00"
     },
     {
       "key": "FRED_UNRATE",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:24.771617+00:00",
+      "started_at": "2026-12-24T11:25:25.319539+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_UNRATE.raw",
       "sha256": "d1388805fe4d49d3116a0c692ace21ed85f3d7e810f36b8f9050f5c664845051",
-      "retrieved_at": "2026-12-24T00:15:25.002527+00:00",
+      "retrieved_at": "2026-12-24T11:25:25.482470+00:00",
       "value": {
         "observed_at_date": "2026-11-01",
         "value": 4.0,
@@ -960,18 +964,18 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 53
       },
-      "finished_at": "2026-12-24T00:15:25.002633+00:00"
+      "finished_at": "2026-12-24T11:25:25.482575+00:00"
     },
     {
       "key": "FRED_DCOILWTICO",
       "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=2025-06-22",
-      "started_at": "2026-12-24T00:15:25.002650+00:00",
+      "started_at": "2026-12-24T11:25:25.482594+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "FRED_DCOILWTICO.raw",
       "sha256": "207db1e4103bb962bfc6ba1864315342dd19804b2bfd61e41166a6cdcfdfbb52",
-      "retrieved_at": "2026-12-24T00:15:25.731775+00:00",
+      "retrieved_at": "2026-12-24T11:25:25.543780+00:00",
       "value": {
         "observed_at_date": "2026-12-22",
         "value": 86.64,
@@ -994,356 +998,356 @@
         "freshness": "LAST_PUBLISHED_OBSERVATION_AGE_EXPLICIT",
         "age_calendar_days": 2
       },
-      "finished_at": "2026-12-24T00:15:25.732447+00:00"
+      "finished_at": "2026-12-24T11:25:25.544448+00:00"
     },
     {
       "key": "YAHOO_SPY",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:25.732465+00:00",
+      "started_at": "2026-12-24T11:25:25.544471+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_SPY.raw",
-      "sha256": "5d087fe238a1667e8a872f9e153dc9dfde34ef9eb3aad1ce9e10c7ce839a892e",
-      "retrieved_at": "2026-12-24T00:15:25.940661+00:00",
+      "sha256": "89231816580431a928c9b151637b8819dee72af355bc0069d92a52ece709edc3",
+      "retrieved_at": "2026-12-24T11:25:25.708764+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 731.47998046875,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 697.4299926757812,
-        "return_5_sessions_pct": 4.882208702027779,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 734.4400024414062,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 696.1500244140625,
+        "return_5_sessions_pct": 5.500248033399369,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:25.941287+00:00"
+      "finished_at": "2026-12-24T11:25:25.709348+00:00"
     },
     {
       "key": "YAHOO_QQQ",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:25.941304+00:00",
+      "started_at": "2026-12-24T11:25:25.709363+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_QQQ.raw",
-      "sha256": "089087341f1ba5b3e7843244108e86c8e35c28f412df6135950c732774116561",
-      "retrieved_at": "2026-12-24T00:15:26.089883+00:00",
+      "sha256": "ad525a74c2208e79b32f8bdf3ea1cfb83eea45cbbd549d22f714b8d16f7be04e",
+      "retrieved_at": "2026-12-24T11:25:25.839199+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 677.989990234375,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 631.7999877929688,
-        "return_5_sessions_pct": 7.310858394087538,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 677.260009765625,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 638.9400024414062,
+        "return_5_sessions_pct": 5.9974343722097645,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:26.090092+00:00"
+      "finished_at": "2026-12-24T11:25:25.839452+00:00"
     },
     {
       "key": "YAHOO_IWM",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:26.090112+00:00",
+      "started_at": "2026-12-24T11:25:25.839468+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_IWM.raw",
-      "sha256": "e31afd92cddd496152fe97875c4c137a3eb3c14bc4edfa1b8c75dc2d8bc494f5",
-      "retrieved_at": "2026-12-24T00:15:26.245250+00:00",
+      "sha256": "93b6b13da1563bf3a07adaa4eb5211c53e1fef2e2cc6c6d91e965552bc7132f5",
+      "retrieved_at": "2026-12-24T11:25:25.968341+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 267.5899963378906,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 260.9200134277344,
-        "return_5_sessions_pct": 2.5563324263754073,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 266.7699890136719,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 258.5400085449219,
+        "return_5_sessions_pct": 3.183252184088947,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:26.245486+00:00"
+      "finished_at": "2026-12-24T11:25:25.968549+00:00"
     },
     {
       "key": "YAHOO_SOXX",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/SOXX?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:26.245501+00:00",
+      "started_at": "2026-12-24T11:25:25.968567+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_SOXX.raw",
-      "sha256": "c38b14c38d123b3418a1842aaf430313ba4eff23c0d38f8e103b95765dd34987",
-      "retrieved_at": "2026-12-24T00:15:26.443114+00:00",
+      "sha256": "1d7f60765958f975381db5f4a8cdc25645f410a7405bfcad75c9b3c6ed89f605",
+      "retrieved_at": "2026-12-24T11:25:26.089984+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 147.52000427246094,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 129.36000061035156,
-        "return_5_sessions_pct": 14.038345374479055,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 143.1300048828125,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 136.83999633789062,
+        "return_5_sessions_pct": 4.59661554607933,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:26.443324+00:00"
+      "finished_at": "2026-12-24T11:25:26.090190+00:00"
     },
     {
       "key": "YAHOO_RSP",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/RSP?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:26.443344+00:00",
+      "started_at": "2026-12-24T11:25:26.090210+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_RSP.raw",
-      "sha256": "eb6d006acbfd611b803ef0e8a6276c2c681a1edd7f8e425af448c95f82a51327",
-      "retrieved_at": "2026-12-24T00:15:26.607575+00:00",
+      "sha256": "f176e923f43b5eba2ccf21bbe0ff25d1d40ac73be8afee5b0e612f2fb517e40c",
+      "retrieved_at": "2026-12-24T11:25:26.212855+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 214.7899932861328,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 210.22999572753906,
-        "return_5_sessions_pct": 2.169051824794588,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 216.05999755859375,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 208.9600067138672,
+        "return_5_sessions_pct": 3.3977749888038256,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:26.607788+00:00"
+      "finished_at": "2026-12-24T11:25:26.213058+00:00"
     },
     {
       "key": "YAHOO_HYG",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/HYG?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:26.607805+00:00",
+      "started_at": "2026-12-24T11:25:26.213076+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_HYG.raw",
-      "sha256": "e820966687ba6df21b3fce7ea89087184e76496e4a0e5fadb9cff4d3e1307623",
-      "retrieved_at": "2026-12-24T00:15:26.766559+00:00",
+      "sha256": "537040aa0ac2717341d1b9ff81bf969fce378b7197066add85cf1a0bf4f21ba1",
+      "retrieved_at": "2026-12-24T11:25:26.339003+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 76.16000366210938,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 76.0999984741211,
-        "return_5_sessions_pct": 0.07885044571807054,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 76.19999694824219,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 76.08000183105469,
+        "return_5_sessions_pct": 0.15772228483112993,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:26.766777+00:00"
+      "finished_at": "2026-12-24T11:25:26.339199+00:00"
     },
     {
       "key": "YAHOO_LQD",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/LQD?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:26.766795+00:00",
+      "started_at": "2026-12-24T11:25:26.339217+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_LQD.raw",
-      "sha256": "cc945c0a7577563cc08c995c8ab282c96a9a7df8acf8a06a582060bec36c4f3a",
-      "retrieved_at": "2026-12-24T00:15:26.940662+00:00",
+      "sha256": "4fead5e859c229813a39003103978dab76a3b1ef57e7047917915701056e4a15",
+      "retrieved_at": "2026-12-24T11:25:26.469875+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 102.97000122070312,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 104.0,
-        "return_5_sessions_pct": -0.9903834416316148,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 103.02999877929688,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 103.6500015258789,
+        "return_5_sessions_pct": -0.5981695489191363,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:26.940877+00:00"
+      "finished_at": "2026-12-24T11:25:26.470504+00:00"
     },
     {
       "key": "YAHOO_COIN",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/COIN?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:26.940894+00:00",
+      "started_at": "2026-12-24T11:25:26.470521+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_COIN.raw",
-      "sha256": "7f65044ea1e0bf328a184a0cc1b09f1698b4bc4a0236432667928d70087ee8fc",
-      "retrieved_at": "2026-12-24T00:15:27.080588+00:00",
+      "sha256": "704809592969d174aa4b326ced65ccb69af7c18bb90f485c5ae78fdebae0af4f",
+      "retrieved_at": "2026-12-24T11:25:26.585171+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 96.83000183105469,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 94.69000244140625,
-        "return_5_sessions_pct": 2.260005633617612,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 98.2300033569336,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 86.56999969482422,
+        "return_5_sessions_pct": 13.468873400962366,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:27.080798+00:00"
+      "finished_at": "2026-12-24T11:25:26.585406+00:00"
     },
     {
       "key": "YAHOO_MSTR",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/MSTR?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:27.080818+00:00",
+      "started_at": "2026-12-24T11:25:26.585422+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_MSTR.raw",
-      "sha256": "ea80797ba6461f0d6a3332998c6a5c1a3b5ed79ce4e605d6bef2fb9af1529242",
-      "retrieved_at": "2026-12-24T00:15:27.248911+00:00",
+      "sha256": "09987e02204a84d001f71a3f03823dd86d0072b96a047076a6c8f54c7446f05e",
+      "retrieved_at": "2026-12-24T11:25:26.692912+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 57.97999954223633,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 59.04999923706055,
-        "return_5_sessions_pct": -1.8120232153240656,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 61.40999984741211,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 53.630001068115234,
+        "return_5_sessions_pct": 14.506803327144313,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:27.249118+00:00"
+      "finished_at": "2026-12-24T11:25:26.693109+00:00"
     },
     {
       "key": "YAHOO_HOOD",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/HOOD?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:27.249135+00:00",
+      "started_at": "2026-12-24T11:25:26.693128+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_HOOD.raw",
-      "sha256": "0252e0f56efd1ff5f058bd623fd934947a7795637096a36a10b3314e9d1308bb",
-      "retrieved_at": "2026-12-24T00:15:27.420649+00:00",
+      "sha256": "320318056c5399e28d2aa0ee7f0242a2ef3b169044aa3ad5bc4463fa0695acfe",
+      "retrieved_at": "2026-12-24T11:25:26.801701+00:00",
       "value": {
-        "observed_at": "2026-12-21T14:30:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 75.05000305175781,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 66.94999694824219,
-        "return_5_sessions_pct": 12.098590698633771,
+        "observed_at": "2026-12-23T14:30:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 75.76000213623047,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 64.5999984741211,
+        "return_5_sessions_pct": 17.27554787262122,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:27.420858+00:00"
+      "finished_at": "2026-12-24T11:25:26.801894+00:00"
     },
     {
       "key": "YAHOO_DX-Y.NYB",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/DX-Y.NYB?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:27.420876+00:00",
+      "started_at": "2026-12-24T11:25:26.801916+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_DX-Y_NYB.raw",
-      "sha256": "6fa048e6296dc2ad336d92f39575cb8e72cf8a640d266d9a001dca8bf0863e96",
-      "retrieved_at": "2026-12-24T00:15:27.558200+00:00",
+      "sha256": "9817f64ba789d3a40beb10db09f1e41023d09c6a3da0074742db7036de0d4674",
+      "retrieved_at": "2026-12-24T11:25:26.915718+00:00",
       "value": {
-        "observed_at": "2026-12-21T05:00:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 106.16000366210938,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 105.91999816894531,
-        "return_5_sessions_pct": 0.22659129278046475,
+        "observed_at": "2026-12-23T05:00:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 106.37000274658203,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 106.62000274658203,
+        "return_5_sessions_pct": -0.23447757790272528,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:27.558451+00:00"
+      "finished_at": "2026-12-24T11:25:26.915922+00:00"
     },
     {
       "key": "YAHOO_^VIX",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/%5EVIX?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:27.558467+00:00",
+      "started_at": "2026-12-24T11:25:26.915940+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO__VIX.raw",
-      "sha256": "f71ed9d7f4191779c476e5ae1ef7675d75a97447546f78f11ddf13964e83bc9f",
-      "retrieved_at": "2026-12-24T00:15:27.697126+00:00",
+      "sha256": "e597936284383dfb881077975938855976c9647544c3523d1ebd31b72c3c13bb",
+      "retrieved_at": "2026-12-24T11:25:27.034226+00:00",
       "value": {
-        "observed_at": "2026-12-21T08:00:00+00:00",
-        "session_date": "2026-12-21",
-        "close": 17.0,
-        "baseline_session_date": "2026-12-14",
-        "baseline_close": 24.610000610351562,
-        "return_5_sessions_pct": -30.92239098584424,
+        "observed_at": "2026-12-23T08:00:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 15.680000305175781,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 23.770000457763672,
+        "return_5_sessions_pct": -34.03449725195762,
         "exchange_timezone": "America/Chicago",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:27.697698+00:00"
+      "finished_at": "2026-12-24T11:25:27.038687+00:00"
     },
     {
       "key": "YAHOO_CL=F",
       "url": "https://query1.finance.yahoo.com/v8/finance/chart/CL%3DF?range=1mo&interval=1d",
-      "started_at": "2026-12-24T00:15:27.697714+00:00",
+      "started_at": "2026-12-24T11:25:27.038705+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "YAHOO_CL_F.raw",
-      "sha256": "9b23d33c05b2816580502d495383505f18a938317b4597636a0aad78fc7f7a77",
-      "retrieved_at": "2026-12-24T00:15:27.842138+00:00",
+      "sha256": "bf5c1980f62fd697108e307847d1f4d2899d4c7e88e3ca0d510d5c4370278e9f",
+      "retrieved_at": "2026-12-24T11:25:27.155358+00:00",
       "value": {
-        "observed_at": "2026-12-22T05:00:00+00:00",
-        "session_date": "2026-12-22",
-        "close": 84.33999633789062,
-        "baseline_session_date": "2026-12-15",
-        "baseline_close": 76.08000183105469,
-        "return_5_sessions_pct": 10.856985157779441,
+        "observed_at": "2026-12-23T05:00:00+00:00",
+        "session_date": "2026-12-23",
+        "close": 81.29000091552734,
+        "baseline_session_date": "2026-12-16",
+        "baseline_close": 78.33999633789062,
+        "return_5_sessions_pct": 3.7656429863909713,
         "exchange_timezone": "America/New_York",
         "timestamp_is_session_open": true,
         "freshness": "LAST_COMPLETED_SESSION",
         "breadth_not_proven": true
       },
-      "finished_at": "2026-12-24T00:15:27.842353+00:00"
+      "finished_at": "2026-12-24T11:25:27.155554+00:00"
     },
     {
       "key": "stablecoins",
       "url": "https://stablecoins.llama.fi/stablecoincharts/all",
-      "started_at": "2026-12-24T00:15:27.842404+00:00",
+      "started_at": "2026-12-24T11:25:27.155569+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "stablecoins.raw.gz",
-      "sha256": "3f582d8782b648d39f3fcbb657eb37513d0f7f7f1e2ff26db934c6b4e2e968cc",
-      "retrieved_at": "2026-12-24T00:15:28.057872+00:00",
+      "sha256": "5e1b5084155a8db0d72b0f26971595212a5261008271180517c5120449ce720e",
+      "retrieved_at": "2026-12-24T11:25:27.354855+00:00",
       "value": {
         "observed_at": "2026-12-23T00:00:00+00:00",
-        "value_usd": 278516687011.18,
+        "value_usd": 278512889264.0,
         "definition": "DefiLlama totalCirculatingUSD.peggedUSD; do not mix with nominal circulating",
         "day_completed": true
       },
-      "finished_at": "2026-12-24T00:15:28.097728+00:00"
+      "finished_at": "2026-12-24T11:25:27.385626+00:00"
     },
     {
       "key": "COINBASE_BTC_spot_cvd",
       "url": "https://api.exchange.coinbase.com/products/BTC-USD/trades?limit=1000",
-      "started_at": "2026-12-24T00:15:28.097752+00:00",
+      "started_at": "2026-12-24T11:25:27.385655+00:00",
       "status": "FAILED",
       "available_at": null,
       "http_status": 200,
       "reason": "ValueError: Coinbase coverage budget exceeded; incomplete is not CVD",
-      "finished_at": "2026-12-24T00:19:28.938048+00:00"
+      "finished_at": "2026-12-24T11:29:27.632375+00:00"
     },
     {
       "key": "COINBASE_ETH_spot_cvd",
       "url": "https://api.exchange.coinbase.com/products/ETH-USD/trades?limit=1000",
-      "started_at": "2026-12-24T00:19:28.938080+00:00",
+      "started_at": "2026-12-24T11:29:27.632417+00:00",
       "status": "FAILED",
       "available_at": null,
       "http_status": 200,
-      "reason": "ValueError: Coinbase coverage budget exceeded; incomplete is not CVD",
+      "reason": "HTTPError: HTTP Error 500: Internal Server Error",
       "last_good_observation": {
         "value": {
           "observed_at": "2026-12-22T19:00:00+00:00",
@@ -3367,76 +3371,72 @@
         "retrieved_at": "2026-12-22T19:22:35.826469+00:00",
         "status": "HISTORICAL_RETAINED_NOT_CURRENT"
       },
-      "finished_at": "2026-12-24T00:23:29.353501+00:00"
+      "finished_at": "2026-12-24T11:30:42.795388+00:00"
     },
     {
       "key": "ETF_BTC",
       "url": "https://farside.co.uk/btc/",
-      "started_at": "2026-12-24T00:23:29.353536+00:00",
+      "started_at": "2026-12-24T11:30:42.795427+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "ETF_BTC.raw",
-      "sha256": "fe4270d5da9fbc87b35578f5da616326df662ee514dd896123f5cde4bbd8d25c",
-      "retrieved_at": "2026-12-24T00:23:30.134479+00:00",
+      "sha256": "32d542889eb07c8631d317478ee73c0c7c723462b511cfc959efb71f9df7e613",
+      "retrieved_at": "2026-12-24T11:30:43.499038+00:00",
       "value": {
-        "observed_at_date": "2026-12-22",
-        "net_flow_million_usd": -77.3,
+        "observed_at_date": "2026-12-23",
+        "net_flow_million_usd": 19.8,
         "last_five_reported_sessions": {
-          "2026-12-16": -281.6,
           "2026-12-17": -89.4,
           "2026-12-18": 12.6,
           "2026-12-21": -216.6,
-          "2026-12-22": -77.3
+          "2026-12-22": -77.3,
+          "2026-12-23": 19.8
         },
-        "five_session_sum_million_usd": -652.3000000000001,
-        "newer_partial_dates": [
-          "2026-12-23"
-        ],
+        "five_session_sum_million_usd": -350.9,
+        "newer_partial_dates": [],
         "revision_policy": "LATEST_REVISED_DESCRIPTIVE_NOT_PIT",
         "available_at": null
       },
-      "finished_at": "2026-12-24T00:23:30.148684+00:00"
+      "finished_at": "2026-12-24T11:30:43.510596+00:00"
     },
     {
       "key": "ETF_ETH",
       "url": "https://farside.co.uk/eth/",
-      "started_at": "2026-12-24T00:23:30.148704+00:00",
+      "started_at": "2026-12-24T11:30:43.510621+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "ETF_ETH.raw",
-      "sha256": "5d5f899d1e41b774dcce55a369323b2b7bc488f56455154e02d95f7bee00665e",
-      "retrieved_at": "2026-12-24T00:23:30.505795+00:00",
+      "sha256": "26c8ad650595d8b40b769b6daee2feedee8ff29b6111df826b9898c9a9e16476",
+      "retrieved_at": "2026-12-24T11:30:44.058021+00:00",
       "value": {
-        "observed_at_date": "2026-12-22",
-        "net_flow_million_usd": -32.5,
+        "observed_at_date": "2026-12-23",
+        "net_flow_million_usd": -13.7,
         "last_five_reported_sessions": {
-          "2026-12-16": -12.0,
           "2026-12-17": 49.2,
           "2026-12-18": 43.0,
           "2026-12-21": 26.6,
-          "2026-12-22": -32.5
+          "2026-12-22": -32.5,
+          "2026-12-23": -13.7
         },
-        "five_session_sum_million_usd": 74.30000000000001,
-        "newer_partial_dates": [
-          "2026-12-23"
-        ],
+        "five_session_sum_million_usd": 72.60000000000001,
+        "newer_partial_dates": [],
         "revision_policy": "LATEST_REVISED_DESCRIPTIVE_NOT_PIT",
         "available_at": null
       },
-      "finished_at": "2026-12-24T00:23:30.515979+00:00"
+      "finished_at": "2026-12-24T11:30:44.065951+00:00"
     },
     {
       "key": "RWA",
       "url": "https://app.rwa.xyz/networks",
-      "started_at": "2026-12-24T00:23:30.515998+00:00",
+      "started_at": "2026-12-24T11:30:44.065972+00:00",
       "status": "FAILED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "RWA.raw.gz",
-      "sha256": "6833e1b06a63d5dadf7c904bf35cc594f6db7c2117555bc51723f95abd61551f",
-      "retrieved_at": "2026-12-24T00:23:30.999889+00:00",
+      "sha256": "76afa2459dfc172ceb9ae36fdf3f3f7b69554b8593a2e54e307d43acb4e0d80a",
+      "retrieved_at": "2026-12-24T11:30:44.655247+00:00",
       "reason": "ValueError: missing RWA structured payload",
       "last_good_observation": {
         "value": {
@@ -3701,57 +3701,57 @@
         "retrieved_at": "2026-12-08T23:38:18.530012+00:00",
         "status": "HISTORICAL_RETAINED_NOT_CURRENT"
       },
-      "finished_at": "2026-12-24T00:23:31.151153+00:00"
+      "finished_at": "2026-12-24T11:30:44.763537+00:00"
     },
     {
       "key": "ISM",
       "url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
-      "started_at": "2026-12-24T00:23:31.151191+00:00",
+      "started_at": "2026-12-24T11:30:44.763581+00:00",
       "status": "ACCESS_BLOCKED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "ISM.raw",
       "sha256": "2b00e9ba5232405175ee282eb5bee399299c655c105edb7531500a5ffaa006dc",
-      "retrieved_at": "2026-12-24T00:23:31.854923+00:00",
+      "retrieved_at": "2026-12-24T11:30:45.297846+00:00",
       "reason": "ValueError: provider access block; no bypass attempted",
-      "finished_at": "2026-12-24T00:23:31.854966+00:00"
+      "finished_at": "2026-12-24T11:30:45.297890+00:00"
     },
     {
       "key": "APPARENT_DEMAND",
       "url": "https://cryptoquant.com/asset/btc/chart/network-indicator/apparent-demand",
-      "started_at": "2026-12-24T00:23:31.854989+00:00",
+      "started_at": "2026-12-24T11:30:45.297906+00:00",
       "status": "FAILED",
       "available_at": null,
       "reason": "HTTPError: HTTP Error 403: Forbidden",
-      "finished_at": "2026-12-24T00:23:31.968133+00:00"
+      "finished_at": "2026-12-24T11:30:45.387889+00:00"
     },
     {
       "key": "BRK_date",
       "url": "https://bitview.space/api/series/date/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:31.968166+00:00",
+      "started_at": "2026-12-24T11:30:45.387920+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_date.raw",
       "sha256": "2ebaf39dd84c9e595a64b90a9134df829ea1c4af805e4c628f7670cc95fdf1f9",
-      "retrieved_at": "2026-12-24T00:23:32.201351+00:00",
+      "retrieved_at": "2026-12-24T11:30:45.645458+00:00",
       "value": {
         "status": "DATE_ALIGNMENT_INDEX",
         "start": 6552,
         "end": 6566
       },
-      "finished_at": "2026-12-24T00:23:32.202483+00:00"
+      "finished_at": "2026-12-24T11:30:45.646803+00:00"
     },
     {
       "key": "BRK_lth_supply",
       "url": "https://bitview.space/api/series/lth_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:32.202505+00:00",
+      "started_at": "2026-12-24T11:30:45.646820+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_lth_supply.raw",
-      "sha256": "690688f50be8ff155398bc22d971cc7fc5b868b7cdb74d814de2dab0611dae27",
-      "retrieved_at": "2026-12-24T00:23:32.371984+00:00",
+      "sha256": "bcf530a3d0b8f6e15442035a07f79b1ee8ed417fc70e8eb4466613726f2d92a4",
+      "retrieved_at": "2026-12-24T11:30:45.846441+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 14367817.42039917,
@@ -3776,20 +3776,20 @@
           "2026-12-22": 14455307.8876834,
           "2026-12-23": 14367817.42039917
         },
-        "computation_version": 3342333469
+        "computation_version": 1322990123
       },
-      "finished_at": "2026-12-24T00:23:32.372073+00:00"
+      "finished_at": "2026-12-24T11:30:45.846523+00:00"
     },
     {
       "key": "BRK_sth_supply",
       "url": "https://bitview.space/api/series/sth_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:32.372094+00:00",
+      "started_at": "2026-12-24T11:30:45.846538+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_sth_supply.raw",
-      "sha256": "526c0ba02be641c9069e3096b7cde1cb243b3972600470c4ff32af9b01ba5e42",
-      "retrieved_at": "2026-12-24T00:23:32.548633+00:00",
+      "sha256": "2a8790a3eaf34bc7bba47e5c17cf9e8183f1fb5fbc0703f8c88e80dd4eaa4926",
+      "retrieved_at": "2026-12-24T11:30:46.059833+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 5761211.76803845,
@@ -3814,20 +3814,20 @@
           "2026-12-22": 5673355.67821527,
           "2026-12-23": 5761211.76803845
         },
-        "computation_version": 3342333469
+        "computation_version": 1322990123
       },
-      "finished_at": "2026-12-24T00:23:32.548715+00:00"
+      "finished_at": "2026-12-24T11:30:46.059905+00:00"
     },
     {
       "key": "BRK_circulating_supply",
       "url": "https://bitview.space/api/series/circulating_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:32.548731+00:00",
+      "started_at": "2026-12-24T11:30:46.059920+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_circulating_supply.raw",
       "sha256": "eff49ead41de40749e60c79908adc1a5f40627e0a8925f29d61ffd4df1688c27",
-      "retrieved_at": "2026-12-24T00:23:32.724484+00:00",
+      "retrieved_at": "2026-12-24T11:30:46.263768+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 20129029.18843762,
@@ -3854,18 +3854,18 @@
         },
         "computation_version": 289659748
       },
-      "finished_at": "2026-12-24T00:23:32.724570+00:00"
+      "finished_at": "2026-12-24T11:30:46.263855+00:00"
     },
     {
       "key": "BRK_balance_1_to_10_btc_supply",
       "url": "https://bitview.space/api/series/balance_1_to_10_btc_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:32.724585+00:00",
+      "started_at": "2026-12-24T11:30:46.263872+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_1_to_10_btc_supply.raw",
       "sha256": "f0c1b701f2b92924791482cf5293a08250b70571ff60e2352735da72b9d8972f",
-      "retrieved_at": "2026-12-24T00:23:32.915964+00:00",
+      "retrieved_at": "2026-12-24T11:30:46.475485+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 2056689.39272891,
@@ -3892,18 +3892,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:32.916044+00:00"
+      "finished_at": "2026-12-24T11:30:46.475573+00:00"
     },
     {
       "key": "BRK_balance_1_to_10_sats_supply",
       "url": "https://bitview.space/api/series/balance_1_to_10_sats_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:32.916062+00:00",
+      "started_at": "2026-12-24T11:30:46.475589+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_1_to_10_sats_supply.raw",
       "sha256": "d85db34db1a1c4d19962f95f8433202a60ff9b6783e41ed390d073ef01511652",
-      "retrieved_at": "2026-12-24T00:23:33.126741+00:00",
+      "retrieved_at": "2026-12-24T11:30:46.692435+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 0.00844441,
@@ -3930,18 +3930,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:33.126825+00:00"
+      "finished_at": "2026-12-24T11:30:46.692523+00:00"
     },
     {
       "key": "BRK_balance_100_to_1k_btc_supply",
       "url": "https://bitview.space/api/series/balance_100_to_1k_btc_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:33.126842+00:00",
+      "started_at": "2026-12-24T11:30:46.692538+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_100_to_1k_btc_supply.raw",
       "sha256": "a724cfd53734b48f03102791edef7b90990ec02a4469990b8f518cd33813aed8",
-      "retrieved_at": "2026-12-24T00:23:33.331288+00:00",
+      "retrieved_at": "2026-12-24T11:30:46.895731+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 5118447.9226642,
@@ -3968,18 +3968,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:33.331367+00:00"
+      "finished_at": "2026-12-24T11:30:46.895816+00:00"
     },
     {
       "key": "BRK_balance_10_to_100_btc_supply",
       "url": "https://bitview.space/api/series/balance_10_to_100_btc_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:33.331419+00:00",
+      "started_at": "2026-12-24T11:30:46.895832+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_10_to_100_btc_supply.raw",
       "sha256": "18a2e6414920bb39cb9640ecd63ed13319a438dceb9fce1be2cfdd43500af44f",
-      "retrieved_at": "2026-12-24T00:23:33.541176+00:00",
+      "retrieved_at": "2026-12-24T11:30:47.109408+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 4209201.64645316,
@@ -4006,18 +4006,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:33.541257+00:00"
+      "finished_at": "2026-12-24T11:30:47.109494+00:00"
     },
     {
       "key": "BRK_balance_1k_to_10k_btc_supply",
       "url": "https://bitview.space/api/series/balance_1k_to_10k_btc_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:33.541275+00:00",
+      "started_at": "2026-12-24T11:30:47.109509+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_1k_to_10k_btc_supply.raw",
       "sha256": "5fcf67524feff6b966111328850e3e357facc8629e2a59d9e74aea4289e0b89c",
-      "retrieved_at": "2026-12-24T00:23:33.740035+00:00",
+      "retrieved_at": "2026-12-24T11:30:47.336399+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 4189075.24993191,
@@ -4044,18 +4044,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:33.740116+00:00"
+      "finished_at": "2026-12-24T11:30:47.336487+00:00"
     },
     {
       "key": "BRK_balance_over_100k_btc_supply",
       "url": "https://bitview.space/api/series/balance_over_100k_btc_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:33.740134+00:00",
+      "started_at": "2026-12-24T11:30:47.336505+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_over_100k_btc_supply.raw",
       "sha256": "0e8c38acdcaa11266376c637f469442410adfad8eef1ad7eeb67fdba581c92dd",
-      "retrieved_at": "2026-12-24T00:23:33.929876+00:00",
+      "retrieved_at": "2026-12-24T11:30:47.541813+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 397860.06900288,
@@ -4082,18 +4082,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:33.929955+00:00"
+      "finished_at": "2026-12-24T11:30:47.541899+00:00"
     },
     {
       "key": "BRK_balance_100_to_1k_sats_supply",
       "url": "https://bitview.space/api/series/balance_100_to_1k_sats_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:33.929971+00:00",
+      "started_at": "2026-12-24T11:30:47.541915+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_100_to_1k_sats_supply.raw",
       "sha256": "e159f188da5ef0b11fd23f8d5363c11269195117b54f898949423ff988c8d5fb",
-      "retrieved_at": "2026-12-24T00:23:34.127218+00:00",
+      "retrieved_at": "2026-12-24T11:30:48.046131+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 30.40865491,
@@ -4120,18 +4120,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:34.127299+00:00"
+      "finished_at": "2026-12-24T11:30:48.046218+00:00"
     },
     {
       "key": "BRK_balance_10_to_100_sats_supply",
       "url": "https://bitview.space/api/series/balance_10_to_100_sats_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:34.127319+00:00",
+      "started_at": "2026-12-24T11:30:48.046237+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_10_to_100_sats_supply.raw",
       "sha256": "42269d81d0f8dfc98946626bf289ed455dbb018819e24939fd53b5ae2a114238",
-      "retrieved_at": "2026-12-24T00:23:34.299921+00:00",
+      "retrieved_at": "2026-12-24T11:30:48.256010+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 0.06188456,
@@ -4158,18 +4158,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:34.299998+00:00"
+      "finished_at": "2026-12-24T11:30:48.256095+00:00"
     },
     {
       "key": "BRK_balance_1k_to_10k_sats_supply",
       "url": "https://bitview.space/api/series/balance_1k_to_10k_sats_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:34.300015+00:00",
+      "started_at": "2026-12-24T11:30:48.256113+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_1k_to_10k_sats_supply.raw",
       "sha256": "c9a6dec562f74a0dff5cc405f7d626faf61b217ab2bb7ecfdddb1cfb41f522e4",
-      "retrieved_at": "2026-12-24T00:23:34.490080+00:00",
+      "retrieved_at": "2026-12-24T11:30:48.486014+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 507.19565413,
@@ -4196,18 +4196,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:34.490161+00:00"
+      "finished_at": "2026-12-24T11:30:48.486102+00:00"
     },
     {
       "key": "BRK_balance_1m_to_10m_sats_supply",
       "url": "https://bitview.space/api/series/balance_1m_to_10m_sats_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:34.490178+00:00",
+      "started_at": "2026-12-24T11:30:48.486121+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_1m_to_10m_sats_supply.raw",
       "sha256": "ba1b8c8c4add2ba36d1640b2e339cc5dd048f1c9e9d9c73d7c214c5d309d1e6f",
-      "retrieved_at": "2026-12-24T00:23:34.657063+00:00",
+      "retrieved_at": "2026-12-24T11:30:48.693945+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 279832.97091808,
@@ -4234,18 +4234,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:34.657139+00:00"
+      "finished_at": "2026-12-24T11:30:48.694034+00:00"
     },
     {
       "key": "BRK_balance_100k_to_1m_sats_supply",
       "url": "https://bitview.space/api/series/balance_100k_to_1m_sats_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:34.657157+00:00",
+      "started_at": "2026-12-24T11:30:48.694055+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_100k_to_1m_sats_supply.raw",
       "sha256": "5a0a21eb14746fd12367e790efe7e2c1bd0b0648940e3ed2e0c2e7c1d581d68b",
-      "retrieved_at": "2026-12-24T00:23:34.815592+00:00",
+      "retrieved_at": "2026-12-24T11:30:48.893119+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 44668.5659664,
@@ -4272,18 +4272,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:34.815671+00:00"
+      "finished_at": "2026-12-24T11:30:48.893206+00:00"
     },
     {
       "key": "BRK_balance_10k_to_100k_btc_supply",
       "url": "https://bitview.space/api/series/balance_10k_to_100k_btc_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:34.815687+00:00",
+      "started_at": "2026-12-24T11:30:48.893227+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_10k_to_100k_btc_supply.raw",
       "sha256": "5bf955b48fabff91dedb91bda6d66ec6fc64d3120d760468771adc617055bc30",
-      "retrieved_at": "2026-12-24T00:23:35.020028+00:00",
+      "retrieved_at": "2026-12-24T11:30:49.107063+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 2750924.21818608,
@@ -4310,18 +4310,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:35.020106+00:00"
+      "finished_at": "2026-12-24T11:30:49.107152+00:00"
     },
     {
       "key": "BRK_balance_10k_to_100k_sats_supply",
       "url": "https://bitview.space/api/series/balance_10k_to_100k_sats_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:35.020123+00:00",
+      "started_at": "2026-12-24T11:30:49.107175+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_10k_to_100k_sats_supply.raw",
       "sha256": "5e491ad2a308b3ea9e34eb10a37f931163b32a031f3399190d3193dcb2e59131",
-      "retrieved_at": "2026-12-24T00:23:35.213008+00:00",
+      "retrieved_at": "2026-12-24T11:30:49.319323+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 5270.97105611,
@@ -4348,18 +4348,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:35.213088+00:00"
+      "finished_at": "2026-12-24T11:30:49.319414+00:00"
     },
     {
       "key": "BRK_balance_10m_to_100m_sats_supply",
       "url": "https://bitview.space/api/series/balance_10m_to_100m_sats_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:35.213106+00:00",
+      "started_at": "2026-12-24T11:30:49.319429+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_balance_10m_to_100m_sats_supply.raw",
       "sha256": "c9f8e37aab2e055952f06f80b865a5e58abc065de6322a5a070d94937e4b7296",
-      "retrieved_at": "2026-12-24T00:23:35.397497+00:00",
+      "retrieved_at": "2026-12-24T11:30:49.532308+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 1073842.79404605,
@@ -4386,18 +4386,18 @@
         },
         "computation_version": 475533862
       },
-      "finished_at": "2026-12-24T00:23:35.397587+00:00"
+      "finished_at": "2026-12-24T11:30:49.532402+00:00"
     },
     {
       "key": "BRK_age_1d_to_1w_supply",
       "url": "https://bitview.space/api/series/age_1d_to_1w_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:35.397604+00:00",
+      "started_at": "2026-12-24T11:30:49.532418+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1d_to_1w_supply.raw",
       "sha256": "69a60cd7c5c18f378a317ab21adf3a8003856d159e3091868fad59637fa90b0b",
-      "retrieved_at": "2026-12-24T00:23:35.576127+00:00",
+      "retrieved_at": "2026-12-24T11:30:49.727613+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 917229.31908353,
@@ -4424,18 +4424,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:35.576207+00:00"
+      "finished_at": "2026-12-24T11:30:49.727704+00:00"
     },
     {
       "key": "BRK_age_1h_to_1d_supply",
       "url": "https://bitview.space/api/series/age_1h_to_1d_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:35.576225+00:00",
+      "started_at": "2026-12-24T11:30:49.727723+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1h_to_1d_supply.raw",
       "sha256": "1a6f258242a98b6bf8a1d16a25f4350af43910ff42fb10dbbdea432594cf4def",
-      "retrieved_at": "2026-12-24T00:23:35.772023+00:00",
+      "retrieved_at": "2026-12-24T11:30:49.938970+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 327799.18211675,
@@ -4462,18 +4462,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:35.772100+00:00"
+      "finished_at": "2026-12-24T11:30:49.939064+00:00"
     },
     {
       "key": "BRK_age_1m_to_2m_supply",
       "url": "https://bitview.space/api/series/age_1m_to_2m_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:35.772117+00:00",
+      "started_at": "2026-12-24T11:30:49.939081+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1m_to_2m_supply.raw",
       "sha256": "66fd5def917f4a7f3786885d152f95349c458503cf642d30e878b35dbfbf46c0",
-      "retrieved_at": "2026-12-24T00:23:35.957281+00:00",
+      "retrieved_at": "2026-12-24T11:30:50.140553+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 652477.75407634,
@@ -4500,18 +4500,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:35.957359+00:00"
+      "finished_at": "2026-12-24T11:30:50.140640+00:00"
     },
     {
       "key": "BRK_age_1w_to_1m_supply",
       "url": "https://bitview.space/api/series/age_1w_to_1m_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:35.957396+00:00",
+      "started_at": "2026-12-24T11:30:50.140657+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1w_to_1m_supply.raw",
       "sha256": "2ec892e878648e8aacb7f5e6dfcf9992bdab1223ba83482c1a30664c3c7fc151",
-      "retrieved_at": "2026-12-24T00:23:36.118995+00:00",
+      "retrieved_at": "2026-12-24T11:30:50.337152+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 2518373.49888021,
@@ -4538,18 +4538,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:36.119071+00:00"
+      "finished_at": "2026-12-24T11:30:50.337240+00:00"
     },
     {
       "key": "BRK_age_2m_to_3m_supply",
       "url": "https://bitview.space/api/series/age_2m_to_3m_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:36.119088+00:00",
+      "started_at": "2026-12-24T11:30:50.337289+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_2m_to_3m_supply.raw",
       "sha256": "3d9e7181d35cac2073f3a0f9815838ef0c3429a6c3ca4ad7dd40c3292891e088",
-      "retrieved_at": "2026-12-24T00:23:36.309754+00:00",
+      "retrieved_at": "2026-12-24T11:30:50.553360+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 662129.9864658,
@@ -4576,18 +4576,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:36.309837+00:00"
+      "finished_at": "2026-12-24T11:30:50.553451+00:00"
     },
     {
       "key": "BRK_age_2y_to_3y_supply",
       "url": "https://bitview.space/api/series/age_2y_to_3y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:36.309855+00:00",
+      "started_at": "2026-12-24T11:30:50.553468+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_2y_to_3y_supply.raw",
       "sha256": "346ce82131a7ac9edf8320490e252fd6f919fccfc3d2bdf6eace64c96f8c7e29",
-      "retrieved_at": "2026-12-24T00:23:36.501719+00:00",
+      "retrieved_at": "2026-12-24T11:30:50.788827+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 1362271.66714976,
@@ -4614,18 +4614,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:36.501797+00:00"
+      "finished_at": "2026-12-24T11:30:50.788920+00:00"
     },
     {
       "key": "BRK_age_3m_to_4m_supply",
       "url": "https://bitview.space/api/series/age_3m_to_4m_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:36.501814+00:00",
+      "started_at": "2026-12-24T11:30:50.788937+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_3m_to_4m_supply.raw",
       "sha256": "b0f36d1bf4a25c728e2c596fb0a6eda68a9757224dc55a2af764c1132e6d46a5",
-      "retrieved_at": "2026-12-24T00:23:36.688777+00:00",
+      "retrieved_at": "2026-12-24T11:30:50.988240+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 304576.9134113,
@@ -4652,18 +4652,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:36.688856+00:00"
+      "finished_at": "2026-12-24T11:30:50.988375+00:00"
     },
     {
       "key": "BRK_age_3y_to_4y_supply",
       "url": "https://bitview.space/api/series/age_3y_to_4y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:36.688875+00:00",
+      "started_at": "2026-12-24T11:30:50.988391+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_3y_to_4y_supply.raw",
       "sha256": "89381d242c426bd3cd9da92098de08203ca749f9f62b742cc6061c0383c63a9c",
-      "retrieved_at": "2026-12-24T00:23:36.893489+00:00",
+      "retrieved_at": "2026-12-24T11:30:51.187772+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 656357.40035952,
@@ -4690,18 +4690,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:36.893558+00:00"
+      "finished_at": "2026-12-24T11:30:51.187860+00:00"
     },
     {
       "key": "BRK_age_4m_to_5m_supply",
       "url": "https://bitview.space/api/series/age_4m_to_5m_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:36.893574+00:00",
+      "started_at": "2026-12-24T11:30:51.187878+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_4m_to_5m_supply.raw",
       "sha256": "cb297af5cc302dcaef3cf1d03c813ce2e47aca4c1a054e69553e157302b8798a",
-      "retrieved_at": "2026-12-24T00:23:37.068091+00:00",
+      "retrieved_at": "2026-12-24T11:30:51.421356+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 362873.01162407,
@@ -4728,18 +4728,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:37.068170+00:00"
+      "finished_at": "2026-12-24T11:30:51.421442+00:00"
     },
     {
       "key": "BRK_age_4y_to_5y_supply",
       "url": "https://bitview.space/api/series/age_4y_to_5y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:37.068188+00:00",
+      "started_at": "2026-12-24T11:30:51.421457+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_4y_to_5y_supply.raw",
       "sha256": "61ed4e38c40670d76585aaaa38b72e6c60e79c7c91c4fc7a6e356eceff6803ab",
-      "retrieved_at": "2026-12-24T00:23:37.263618+00:00",
+      "retrieved_at": "2026-12-24T11:30:51.635368+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 810703.64710395,
@@ -4766,18 +4766,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:37.263699+00:00"
+      "finished_at": "2026-12-24T11:30:51.635442+00:00"
     },
     {
       "key": "BRK_age_5m_to_6m_supply",
       "url": "https://bitview.space/api/series/age_5m_to_6m_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:37.263720+00:00",
+      "started_at": "2026-12-24T11:30:51.635456+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_5m_to_6m_supply.raw",
       "sha256": "031e1cecf6a34463a8184551022e434269082dc3320135e9bb15be7b924c45cf",
-      "retrieved_at": "2026-12-24T00:23:37.459790+00:00",
+      "retrieved_at": "2026-12-24T11:30:51.849117+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 200732.84575989,
@@ -4804,18 +4804,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:37.459871+00:00"
+      "finished_at": "2026-12-24T11:30:51.849204+00:00"
     },
     {
       "key": "BRK_age_5y_to_6y_supply",
       "url": "https://bitview.space/api/series/age_5y_to_6y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:37.459887+00:00",
+      "started_at": "2026-12-24T11:30:51.849223+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_5y_to_6y_supply.raw",
       "sha256": "d2aac07c98368626fe0b4e4c69f5aec0ab7b14f321484d5985ded970bb895edc",
-      "retrieved_at": "2026-12-24T00:23:37.643559+00:00",
+      "retrieved_at": "2026-12-24T11:30:52.059956+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 721285.45391054,
@@ -4842,18 +4842,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:37.643639+00:00"
+      "finished_at": "2026-12-24T11:30:52.060043+00:00"
     },
     {
       "key": "BRK_age_6m_to_9m_supply",
       "url": "https://bitview.space/api/series/age_6m_to_9m_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:37.643655+00:00",
+      "started_at": "2026-12-24T11:30:52.060061+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_6m_to_9m_supply.raw",
       "sha256": "f5033223ff7d3b72e074673819db12efbe28e35a68aca54793ec42ee22ab1fb2",
-      "retrieved_at": "2026-12-24T00:23:37.828106+00:00",
+      "retrieved_at": "2026-12-24T11:30:52.280472+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 652338.97258508,
@@ -4880,18 +4880,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:37.828185+00:00"
+      "finished_at": "2026-12-24T11:30:52.280552+00:00"
     },
     {
       "key": "BRK_age_6y_to_7y_supply",
       "url": "https://bitview.space/api/series/age_6y_to_7y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:37.828206+00:00",
+      "started_at": "2026-12-24T11:30:52.280568+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_6y_to_7y_supply.raw",
       "sha256": "a1095c9b59009e33a07b96d33c3727fbdfbe3ed4739319b69a0bbb7ec6572771",
-      "retrieved_at": "2026-12-24T00:23:38.009812+00:00",
+      "retrieved_at": "2026-12-24T11:30:52.482706+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 437407.8713079,
@@ -4918,18 +4918,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:38.009890+00:00"
+      "finished_at": "2026-12-24T11:30:52.482794+00:00"
     },
     {
       "key": "BRK_age_7y_to_8y_supply",
       "url": "https://bitview.space/api/series/age_7y_to_8y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:38.009906+00:00",
+      "started_at": "2026-12-24T11:30:52.482811+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_7y_to_8y_supply.raw",
       "sha256": "44daab30dd21ac3f79f9089320160c78b11fc121fbe7ff454a990fdbf0515222",
-      "retrieved_at": "2026-12-24T00:23:38.219656+00:00",
+      "retrieved_at": "2026-12-24T11:30:52.694092+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 435316.67532157,
@@ -4956,18 +4956,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:38.219735+00:00"
+      "finished_at": "2026-12-24T11:30:52.694176+00:00"
     },
     {
       "key": "BRK_age_9m_to_1y_supply",
       "url": "https://bitview.space/api/series/age_9m_to_1y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:38.219754+00:00",
+      "started_at": "2026-12-24T11:30:52.694195+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_9m_to_1y_supply.raw",
       "sha256": "347e48dca4d705c8c294b20c05d3ff79b217fb33aeb753adc6130a68bb033f7d",
-      "retrieved_at": "2026-12-24T00:23:38.397646+00:00",
+      "retrieved_at": "2026-12-24T11:30:52.897964+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 850038.77387805,
@@ -4994,18 +4994,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:38.397748+00:00"
+      "finished_at": "2026-12-24T11:30:52.898052+00:00"
     },
     {
       "key": "BRK_age_over_15y_supply",
       "url": "https://bitview.space/api/series/age_over_15y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:38.397765+00:00",
+      "started_at": "2026-12-24T11:30:52.898070+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_over_15y_supply.raw",
       "sha256": "4e5638e5d79ded665066ba86695fc79d5e194b142559485e770bac56f072b9f3",
-      "retrieved_at": "2026-12-24T00:23:38.599506+00:00",
+      "retrieved_at": "2026-12-24T11:30:53.108083+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 2208069.95063139,
@@ -5032,18 +5032,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:38.599588+00:00"
+      "finished_at": "2026-12-24T11:30:53.108170+00:00"
     },
     {
       "key": "BRK_age_under_1h_supply",
       "url": "https://bitview.space/api/series/age_under_1h_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:38.599603+00:00",
+      "started_at": "2026-12-24T11:30:53.108187+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_under_1h_supply.raw",
       "sha256": "a7d4d4483a8f36f3bd5001f1c597db6ef96c045d9611284613632de2e8ef08a1",
-      "retrieved_at": "2026-12-24T00:23:38.774809+00:00",
+      "retrieved_at": "2026-12-24T11:30:53.306632+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 15752.10238045,
@@ -5070,18 +5070,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:38.774887+00:00"
+      "finished_at": "2026-12-24T11:30:53.306718+00:00"
     },
     {
       "key": "BRK_age_18m_to_2y_supply",
       "url": "https://bitview.space/api/series/age_18m_to_2y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:38.774905+00:00",
+      "started_at": "2026-12-24T11:30:53.306736+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_18m_to_2y_supply.raw",
       "sha256": "6dd97356f218f5f4ebe9bec641df3115638320ef39ed7c4ee8c96869ec4b26a7",
-      "retrieved_at": "2026-12-24T00:23:38.994623+00:00",
+      "retrieved_at": "2026-12-24T11:30:53.527671+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 1003544.01105316,
@@ -5108,18 +5108,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:38.994707+00:00"
+      "finished_at": "2026-12-24T11:30:53.527761+00:00"
     },
     {
       "key": "BRK_age_1y_to_18m_supply",
       "url": "https://bitview.space/api/series/age_1y_to_18m_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:38.994726+00:00",
+      "started_at": "2026-12-24T11:30:53.527778+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1y_to_18m_supply.raw",
       "sha256": "b102dc0f722a871a08cb9e78929e515dfb0436825924342f5e0f10cd6ef8f574",
-      "retrieved_at": "2026-12-24T00:23:39.187338+00:00",
+      "retrieved_at": "2026-12-24T11:30:53.735944+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 2495604.07382909,
@@ -5146,18 +5146,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:39.187460+00:00"
+      "finished_at": "2026-12-24T11:30:53.736031+00:00"
     },
     {
       "key": "BRK_age_8y_to_10y_supply",
       "url": "https://bitview.space/api/series/age_8y_to_10y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:39.187476+00:00",
+      "started_at": "2026-12-24T11:30:53.736051+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_8y_to_10y_supply.raw",
       "sha256": "6a6d330406fc7732a90d0d6d4f612e86b02e46c3b596a267d194b6af33a19cec",
-      "retrieved_at": "2026-12-24T00:23:39.376686+00:00",
+      "retrieved_at": "2026-12-24T11:30:53.954971+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 1159459.80091351,
@@ -5184,18 +5184,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:39.376771+00:00"
+      "finished_at": "2026-12-24T11:30:53.955062+00:00"
     },
     {
       "key": "BRK_age_10y_to_12y_supply",
       "url": "https://bitview.space/api/series/age_10y_to_12y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:39.376789+00:00",
+      "started_at": "2026-12-24T11:30:53.955083+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_10y_to_12y_supply.raw",
       "sha256": "581bcefc0df5b312b340aafc22b14bc5d038c7c4c5c1a280bb68ec2e8cd9d120",
-      "retrieved_at": "2026-12-24T00:23:39.564861+00:00",
+      "retrieved_at": "2026-12-24T11:30:54.172787+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 442914.71664948,
@@ -5222,18 +5222,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:39.564946+00:00"
+      "finished_at": "2026-12-24T11:30:54.172876+00:00"
     },
     {
       "key": "BRK_age_12y_to_15y_supply",
       "url": "https://bitview.space/api/series/age_12y_to_15y_supply/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:39.564963+00:00",
+      "started_at": "2026-12-24T11:30:54.172894+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_12y_to_15y_supply.raw",
       "sha256": "19225f407364798663422aeb53d3c80d351d039bbe13e3eb07e1efacbb5905e4",
-      "retrieved_at": "2026-12-24T00:23:39.757982+00:00",
+      "retrieved_at": "2026-12-24T11:30:54.388584+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 931771.55994628,
@@ -5260,18 +5260,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:39.758068+00:00"
+      "finished_at": "2026-12-24T11:30:54.388673+00:00"
     },
     {
       "key": "BRK_age_1d_to_1w_realized_cap",
       "url": "https://bitview.space/api/series/age_1d_to_1w_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:39.758087+00:00",
+      "started_at": "2026-12-24T11:30:54.388691+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1d_to_1w_realized_cap.raw",
       "sha256": "644a29fa1041ceaf477db13b76b48b2be0633e3a3f0308e67936301d0cb785e6",
-      "retrieved_at": "2026-12-24T00:23:39.941176+00:00",
+      "retrieved_at": "2026-12-24T11:30:54.603806+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 41608899531.1,
@@ -5298,18 +5298,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:39.941267+00:00"
+      "finished_at": "2026-12-24T11:30:54.603897+00:00"
     },
     {
       "key": "BRK_age_1h_to_1d_realized_cap",
       "url": "https://bitview.space/api/series/age_1h_to_1d_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:39.941284+00:00",
+      "started_at": "2026-12-24T11:30:54.603914+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1h_to_1d_realized_cap.raw",
       "sha256": "86242c53b5e56d36f12c09468da5a62ed6ba26eedc83546acf99fb8bf05bc339",
-      "retrieved_at": "2026-12-24T00:23:40.140282+00:00",
+      "retrieved_at": "2026-12-24T11:30:54.819352+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 15411623379.55,
@@ -5336,18 +5336,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:40.140366+00:00"
+      "finished_at": "2026-12-24T11:30:54.819437+00:00"
     },
     {
       "key": "BRK_age_1m_to_2m_realized_cap",
       "url": "https://bitview.space/api/series/age_1m_to_2m_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:40.140407+00:00",
+      "started_at": "2026-12-24T11:30:54.819452+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1m_to_2m_realized_cap.raw",
       "sha256": "eae424e8c3785fe95d60c34d1e6f7b93d4ccff9d66afbc0c05f01d73fdf2aea6",
-      "retrieved_at": "2026-12-24T00:23:40.319961+00:00",
+      "retrieved_at": "2026-12-24T11:30:55.027015+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 46985675736.63,
@@ -5374,18 +5374,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:40.320046+00:00"
+      "finished_at": "2026-12-24T11:30:55.027102+00:00"
     },
     {
       "key": "BRK_age_1w_to_1m_realized_cap",
       "url": "https://bitview.space/api/series/age_1w_to_1m_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:40.320064+00:00",
+      "started_at": "2026-12-24T11:30:55.027119+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1w_to_1m_realized_cap.raw",
       "sha256": "09ff7df247eed524f94a6366b634f111b980f5f726c7f4f1c87cb6a2c4a28d23",
-      "retrieved_at": "2026-12-24T00:23:40.528017+00:00",
+      "retrieved_at": "2026-12-24T11:30:55.246693+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 121022387372.03,
@@ -5412,18 +5412,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:40.528102+00:00"
+      "finished_at": "2026-12-24T11:30:55.246780+00:00"
     },
     {
       "key": "BRK_age_2m_to_3m_realized_cap",
       "url": "https://bitview.space/api/series/age_2m_to_3m_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:40.528123+00:00",
+      "started_at": "2026-12-24T11:30:55.246797+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_2m_to_3m_realized_cap.raw",
       "sha256": "beeb8c20845a09c4d9a319c7e09d385f49a98ae87749f76b0fe7a88bb23e0255",
-      "retrieved_at": "2026-12-24T00:23:40.684453+00:00",
+      "retrieved_at": "2026-12-24T11:30:55.452221+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 54664619245.59,
@@ -5450,18 +5450,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:40.684540+00:00"
+      "finished_at": "2026-12-24T11:30:55.452344+00:00"
     },
     {
       "key": "BRK_age_2y_to_3y_realized_cap",
       "url": "https://bitview.space/api/series/age_2y_to_3y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:40.684556+00:00",
+      "started_at": "2026-12-24T11:30:55.452359+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_2y_to_3y_realized_cap.raw",
       "sha256": "eda59fe20086939ce7a5a62dc0ac1a39eb2d86b8f160c6e16381b579ccb28505",
-      "retrieved_at": "2026-12-24T00:23:40.860307+00:00",
+      "retrieved_at": "2026-12-24T11:30:55.660597+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 96710500056.79,
@@ -5488,18 +5488,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:40.860453+00:00"
+      "finished_at": "2026-12-24T11:30:55.660684+00:00"
     },
     {
       "key": "BRK_age_3m_to_4m_realized_cap",
       "url": "https://bitview.space/api/series/age_3m_to_4m_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:40.860470+00:00",
+      "started_at": "2026-12-24T11:30:55.660699+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_3m_to_4m_realized_cap.raw",
       "sha256": "8294f71adb32c7d3b8ce91cab45dd30b6258631507304045fe9cd42f39636587",
-      "retrieved_at": "2026-12-24T00:23:41.030002+00:00",
+      "retrieved_at": "2026-12-24T11:30:55.873506+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 24298382971.18,
@@ -5526,18 +5526,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:41.030087+00:00"
+      "finished_at": "2026-12-24T11:30:55.873596+00:00"
     },
     {
       "key": "BRK_age_3y_to_4y_realized_cap",
       "url": "https://bitview.space/api/series/age_3y_to_4y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:41.030110+00:00",
+      "started_at": "2026-12-24T11:30:55.873613+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_3y_to_4y_realized_cap.raw",
       "sha256": "028f9cf9b8e1b401a7d4c03e8cf8edac1f64448c6532bc274682318bfd50dfb8",
-      "retrieved_at": "2026-12-24T00:23:41.236003+00:00",
+      "retrieved_at": "2026-12-24T11:30:56.073500+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 18531718069.86,
@@ -5564,18 +5564,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:41.236087+00:00"
+      "finished_at": "2026-12-24T11:30:56.073585+00:00"
     },
     {
       "key": "BRK_age_4m_to_5m_realized_cap",
       "url": "https://bitview.space/api/series/age_4m_to_5m_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:41.236105+00:00",
+      "started_at": "2026-12-24T11:30:56.073603+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_4m_to_5m_realized_cap.raw",
       "sha256": "f1e4b4a2df5ff3c53c70755cd936575a7aaa12f5466fdcea6850ee5b4f80c199",
-      "retrieved_at": "2026-12-24T00:23:41.416037+00:00",
+      "retrieved_at": "2026-12-24T11:30:56.282521+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 24252701611.22,
@@ -5602,18 +5602,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:41.416124+00:00"
+      "finished_at": "2026-12-24T11:30:56.282609+00:00"
     },
     {
       "key": "BRK_age_4y_to_5y_realized_cap",
       "url": "https://bitview.space/api/series/age_4y_to_5y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:41.416144+00:00",
+      "started_at": "2026-12-24T11:30:56.282626+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_4y_to_5y_realized_cap.raw",
       "sha256": "8997035ea85f90005d9cb123d7f780b2b208e9ebbb4a6171d2eb019366dcb5b1",
-      "retrieved_at": "2026-12-24T00:23:41.611177+00:00",
+      "retrieved_at": "2026-12-24T11:30:56.493180+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 22016510148.37,
@@ -5640,18 +5640,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:41.611262+00:00"
+      "finished_at": "2026-12-24T11:30:56.493285+00:00"
     },
     {
       "key": "BRK_age_5m_to_6m_realized_cap",
       "url": "https://bitview.space/api/series/age_5m_to_6m_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:41.611278+00:00",
+      "started_at": "2026-12-24T11:30:56.493304+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_5m_to_6m_realized_cap.raw",
       "sha256": "53cbace5104ea3579a48ebddbb62b46d78ed0ced08bcd59ee78427fa23bd24d5",
-      "retrieved_at": "2026-12-24T00:23:41.808957+00:00",
+      "retrieved_at": "2026-12-24T11:30:56.689893+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 12588540118.37,
@@ -5678,18 +5678,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:41.809042+00:00"
+      "finished_at": "2026-12-24T11:30:56.689976+00:00"
     },
     {
       "key": "BRK_age_5y_to_6y_realized_cap",
       "url": "https://bitview.space/api/series/age_5y_to_6y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:41.809061+00:00",
+      "started_at": "2026-12-24T11:30:56.689995+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_5y_to_6y_realized_cap.raw",
       "sha256": "c49f1d866a1506f1b32a0f74ed42589e52a05bc9115bdc81b1cb1570eb902cf9",
-      "retrieved_at": "2026-12-24T00:23:41.965045+00:00",
+      "retrieved_at": "2026-12-24T11:30:56.907730+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 33955471448.14,
@@ -5716,18 +5716,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:41.965129+00:00"
+      "finished_at": "2026-12-24T11:30:56.907810+00:00"
     },
     {
       "key": "BRK_age_6m_to_9m_realized_cap",
       "url": "https://bitview.space/api/series/age_6m_to_9m_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:41.965151+00:00",
+      "started_at": "2026-12-24T11:30:56.907829+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_6m_to_9m_realized_cap.raw",
       "sha256": "8e499b1d3b98fb78069fe3041ffe905e6727223285284d1ab6f3a1b904fe0eb4",
-      "retrieved_at": "2026-12-24T00:23:42.138066+00:00",
+      "retrieved_at": "2026-12-24T11:30:57.115771+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 47728884535.91,
@@ -5754,18 +5754,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:42.138152+00:00"
+      "finished_at": "2026-12-24T11:30:57.115858+00:00"
     },
     {
       "key": "BRK_age_6y_to_7y_realized_cap",
       "url": "https://bitview.space/api/series/age_6y_to_7y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:42.138173+00:00",
+      "started_at": "2026-12-24T11:30:57.115875+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_6y_to_7y_realized_cap.raw",
       "sha256": "aa9c9f0e493700c79b3cfba2d8171d20eb688a17ecee6ffe1e925fed886a509f",
-      "retrieved_at": "2026-12-24T00:23:42.295996+00:00",
+      "retrieved_at": "2026-12-24T11:30:57.327493+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 5217210170.13,
@@ -5792,18 +5792,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:42.296077+00:00"
+      "finished_at": "2026-12-24T11:30:57.327581+00:00"
     },
     {
       "key": "BRK_age_7y_to_8y_realized_cap",
       "url": "https://bitview.space/api/series/age_7y_to_8y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:42.296097+00:00",
+      "started_at": "2026-12-24T11:30:57.327597+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_7y_to_8y_realized_cap.raw",
       "sha256": "cab420eabd77e8533e3035ee4594b932564283b7d042486d08300fa9e7f9032a",
-      "retrieved_at": "2026-12-24T00:23:42.470807+00:00",
+      "retrieved_at": "2026-12-24T11:30:57.589569+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 3173776525.26,
@@ -5830,18 +5830,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:42.470893+00:00"
+      "finished_at": "2026-12-24T11:30:57.589654+00:00"
     },
     {
       "key": "BRK_age_9m_to_1y_realized_cap",
       "url": "https://bitview.space/api/series/age_9m_to_1y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:42.470914+00:00",
+      "started_at": "2026-12-24T11:30:57.589673+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_9m_to_1y_realized_cap.raw",
       "sha256": "e7429802f86c00e66d21fe5a9ed32d6cc78c7d230e25825c4bfec5de0c9be012",
-      "retrieved_at": "2026-12-24T00:23:42.665489+00:00",
+      "retrieved_at": "2026-12-24T11:30:57.821408+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 68626485112.15,
@@ -5868,18 +5868,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:42.665576+00:00"
+      "finished_at": "2026-12-24T11:30:57.821493+00:00"
     },
     {
       "key": "BRK_age_over_15y_realized_cap",
       "url": "https://bitview.space/api/series/age_over_15y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:42.665594+00:00",
+      "started_at": "2026-12-24T11:30:57.821511+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_over_15y_realized_cap.raw",
       "sha256": "1567282ddb0af98b74497f1b3b14c1bc9860d6db2d1ceda90d48c4aa79f8ffd4",
-      "retrieved_at": "2026-12-24T00:23:42.850090+00:00",
+      "retrieved_at": "2026-12-24T11:30:58.023363+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 2435392.46,
@@ -5906,18 +5906,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:42.850174+00:00"
+      "finished_at": "2026-12-24T11:30:58.023449+00:00"
     },
     {
       "key": "BRK_age_under_1h_realized_cap",
       "url": "https://bitview.space/api/series/age_under_1h_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:42.850192+00:00",
+      "started_at": "2026-12-24T11:30:58.023464+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_under_1h_realized_cap.raw",
       "sha256": "cb5c47cc0bdcff715e81900fba387578b62c74e84e66243fcaec5c4941cb30ea",
-      "retrieved_at": "2026-12-24T00:23:43.059307+00:00",
+      "retrieved_at": "2026-12-24T11:30:58.246308+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 738858676.02,
@@ -5944,18 +5944,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:43.059430+00:00"
+      "finished_at": "2026-12-24T11:30:58.246395+00:00"
     },
     {
       "key": "BRK_age_18m_to_2y_realized_cap",
       "url": "https://bitview.space/api/series/age_18m_to_2y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:43.059445+00:00",
+      "started_at": "2026-12-24T11:30:58.246409+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_18m_to_2y_realized_cap.raw",
       "sha256": "840672bd7cccd580be6e3336077fadb043e4c396d092f689aea3ec731a034c8a",
-      "retrieved_at": "2026-12-24T00:23:43.267308+00:00",
+      "retrieved_at": "2026-12-24T11:30:58.443623+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 98598317250.89,
@@ -5982,18 +5982,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:43.267412+00:00"
+      "finished_at": "2026-12-24T11:30:58.443708+00:00"
     },
     {
       "key": "BRK_age_1y_to_18m_realized_cap",
       "url": "https://bitview.space/api/series/age_1y_to_18m_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:43.267427+00:00",
+      "started_at": "2026-12-24T11:30:58.443725+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_1y_to_18m_realized_cap.raw",
       "sha256": "7271bdbf6c2ac35561f819ba878dd0a7c0083a434823e143b3b3fddf9051d0ed",
-      "retrieved_at": "2026-12-24T00:23:43.444074+00:00",
+      "retrieved_at": "2026-12-24T11:30:58.659660+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 252219662549.44,
@@ -6020,18 +6020,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:43.444159+00:00"
+      "finished_at": "2026-12-24T11:30:58.659746+00:00"
     },
     {
       "key": "BRK_age_8y_to_10y_realized_cap",
       "url": "https://bitview.space/api/series/age_8y_to_10y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:43.444179+00:00",
+      "started_at": "2026-12-24T11:30:58.659763+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_8y_to_10y_realized_cap.raw",
       "sha256": "505bd75c2d6c9895a4c5f8bdb1c0fe61bba4062afe8d8d85cf889908d7383666",
-      "retrieved_at": "2026-12-24T00:23:43.612763+00:00",
+      "retrieved_at": "2026-12-24T11:30:58.864728+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 7917399969.4,
@@ -6058,18 +6058,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:43.612849+00:00"
+      "finished_at": "2026-12-24T11:30:58.864814+00:00"
     },
     {
       "key": "BRK_age_10y_to_12y_realized_cap",
       "url": "https://bitview.space/api/series/age_10y_to_12y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:43.612866+00:00",
+      "started_at": "2026-12-24T11:30:58.864830+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_10y_to_12y_realized_cap.raw",
       "sha256": "3bb1ea3e695a9e340215043a2c2fd8018daeb6896f71f2776a2d85f1e5dbc004",
-      "retrieved_at": "2026-12-24T00:23:43.778304+00:00",
+      "retrieved_at": "2026-12-24T11:30:59.079321+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 195254371.63,
@@ -6096,18 +6096,18 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:43.778411+00:00"
+      "finished_at": "2026-12-24T11:30:59.079408+00:00"
     },
     {
       "key": "BRK_age_12y_to_15y_realized_cap",
       "url": "https://bitview.space/api/series/age_12y_to_15y_realized_cap/day1?start=2026-12-10&end=2026-12-24",
-      "started_at": "2026-12-24T00:23:43.778426+00:00",
+      "started_at": "2026-12-24T11:30:59.079423+00:00",
       "status": "COLLECTED_VALIDATED",
       "available_at": null,
       "http_status": 200,
       "raw_file": "BRK_age_12y_to_15y_realized_cap.raw",
       "sha256": "2a37f32b89b3e19008594b7dbade1a09799fa86304839394043752aaec3b1ada",
-      "retrieved_at": "2026-12-24T00:23:43.947171+00:00",
+      "retrieved_at": "2026-12-24T11:30:59.284518+00:00",
       "value": {
         "observed_at_date": "2026-12-23",
         "value": 268618134.29,
@@ -6134,7 +6134,7 @@
         },
         "computation_version": 2094694592
       },
-      "finished_at": "2026-12-24T00:23:43.947255+00:00"
+      "finished_at": "2026-12-24T11:30:59.284615+00:00"
     },
     {
       "key": "TV_MFI",
