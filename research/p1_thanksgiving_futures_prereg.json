@@ -1,0 +1,45 @@
+{
+  "status": "SHADOW_RESEARCH_CANDIDATE_NOT_ACCEPTED",
+  "instruments": [
+    "ES",
+    "NQ",
+    "YM",
+    "RTY"
+  ],
+  "anchor": "Monday after US Thanksgiving 07:00 America/New_York (approximate screenshot time; timezone unverified)",
+  "sensitivity": [
+    "08:00",
+    "09:00",
+    "09:25"
+  ],
+  "reference": "prior Friday official settlement, same contract, no roll across event",
+  "features": [
+    "all four positive",
+    "NQ leads",
+    "prior 20 trading day drawdown",
+    "holiday week return"
+  ],
+  "thresholds": {
+    "drawdown_pct": [
+      5,
+      10
+    ],
+    "rebound_pct": [
+      3,
+      5
+    ]
+  },
+  "outcomes": [
+    "cash open-to-close",
+    "BTC 24h",
+    "BTC 72h",
+    "BTC 168h"
+  ],
+  "controls": "matched nonholiday Mondays, same drawdown and rebound bins",
+  "sources_candidates": [
+    "CME DataMine",
+    "Databento historical CME"
+  ],
+  "data_status": "NOT_ACQUIRED",
+  "no_daily_proxy_as_premarket": true
+}
