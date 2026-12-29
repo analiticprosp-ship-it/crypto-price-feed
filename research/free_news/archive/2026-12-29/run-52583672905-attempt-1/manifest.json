@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.1",
+  "status": "SHADOW_RESEARCH_ONLY",
+  "collection_status": "OK",
+  "coverage_status": "PARTIAL",
+  "run_id": 52583672905,
+  "run_attempt": 1,
+  "head_sha": "a9f38429182906a5c3f6d59632b58904ac545d54",
+  "artifact_id": 18171411118,
+  "artifact_digest": "sha256:cce01cd5275528551b9fb8bd84346844b92f0a6b54cbd7b580c2dd1caca0cb8e",
+  "artifact_size_bytes": 156348,
+  "archived_file": "receipts.zip",
+  "source_url": "https://github.com/analiticprosp-ship-it/crypto-price-feed/actions/runs/52583672905/artifacts/18171411118",
+  "original_artifact_expires_at": "2027-03-29T18:16:08Z",
+  "counts": {
+    "observations": 628,
+    "unique_source_items": 314,
+    "repeat_observations": 314,
+    "duplicate_receipt_rows": 0,
+    "items_with_response_time": 314,
+    "enabled_sources": 12,
+    "successful_sources": 12,
+    "tests_passed": 15,
+    "protocol_rows_excluded_by_policy_per_round": 680
+  },
+  "known_gaps": {
+    "bybit_announcements": "HTTP_403_4_PREVIOUS_ROUNDS",
+    "mexc_announcements": "NON_JSON_2_PREVIOUS_ROUNDS",
+    "binance_announcements": "AUTH_REQUIRED_NOT_TESTED",
+    "cftc_press": "PROVIDER_RSS_DISABLED"
+  },
+  "validation": "ZIP SHA-256, CRC, source counts, response timestamps and payload hashes verified; 314 keys have two observations. Git blob hash matches local bytes.",
+  "limitations": [
+    "Protocol source window 50 latest per feed; full history already archived in run 52582837421.",
+    "No market join or recurring trigger; source-level coverage is partial.",
+    "No inferred earlier first availability."
+  ]
+}
