@@ -16,3 +16,9 @@ Workflow: PR/manual validation, two separate rounds with 15-second pause, merge 
 - Empty responses, invalid items, and network failures are explicit. Feed windows can roll over between polls. Count raw and unique source items separately; do not infer missing history.
 
 Next gates: retain immutable run files outside artifact expiration with a controlled archive and access review; verify actual source coverage; then schedule on default branch only after approval and test PIT market-response joins in SHADOW. No signal acceptance.
+
+## 2026-12-29 real validation
+
+Run 52574396613, commit 0ca29e5671c7b03621c8a4d473922550a7e0e476: ten passing tests; 2 rounds, 120 observations, 60 distinct source keys, 60 repeat observations, all 60 response-clock records. SEC 25, Fed 20, ECB 15 per round. Bybit public API returned 403 in both rounds; no bypass attempted. Overall PARTIAL. Original artifact 18166692950 verified byte-for-byte, then archived in isolated branch research/free-news-receipt-archive (commit 92a78c29a15086c74f2d678b048a315e86cd3c3d). Archive is manual, not a confirmed automatic pipeline.
+
+Next candidates: Coinbase and Kraken's officially advertised status Atom feeds. These are operational incident sources (withdrawals, deposits, trading, API interruptions), not comprehensive crypto-market news. Atom updates remain separate from publication; an incident feed alone is not evidence that a specific asset is affected or a market event is causally attributed. Bybit remains visibly unavailable, not replaced by different exchanges.
