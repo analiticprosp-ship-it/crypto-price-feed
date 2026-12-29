@@ -185,8 +185,9 @@ def collect(config, output, fetcher=None):
         observed = None
         status, error, payload_hash = "OK", None, None
         items, source_records = [], []
+        excluded_by_policy = 0
         try:
-            req = urllib.request.Request(source["url"], headers={"User-Agent": "CryptoPortfolioResearchNews/1.2 (public research; contact via GitHub)", "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json", "Accept-Language":"en-US"})
+            req = urllib.request.Request(source["url"], headers={"User-Agent": "CryptoPortfolioResearchNews/1.3 (public research; contact via GitHub)", "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, application/json", "Accept-Language":"en-US"})
             with fetcher(req, timeout=15) as response:
                 raw = response.read(2_000_001)
                 observed = now()
@@ -204,7 +205,7 @@ def collect(config, output, fetcher=None):
                            "PUBLISHED_UNPARSEABLE" if item["published_raw"] else "PUBLISHED_MISSING")
                 if published and published > observed:
                     quality = "SOURCE_CLAIM_AFTER_OBSERVATION"
-                source_records.append({"schema_version":"1.2","run_id":run_id,
+                source_records.append({"schema_version":"1.3","run_id":run_id,
                     "source":source["id"],"category":source.get("category"),"source_class":source.get("source_class","PRIMARY"),"dedupe_key":key,
                     **item,"published_at_utc":published,"updated_at_utc":normalize_date(item["updated_raw"]),
                     "first_seen_at_utc":observed,"collected_at_utc":now(),"payload_sha256":payload_hash,
@@ -213,6 +214,16 @@ def collect(config, output, fetcher=None):
                 status = "EMPTY_OR_NO_VALID_ITEMS"
             elif len(source_records) != len(items):
                 status = "PARTIAL_ITEMS"
+            limit = source.get("max_retained_items")
+            if limit is not None:
+                if not isinstance(limit, int) or isinstance(limit, bool) or limit < 1:
+                    raise ValueError("invalid max_retained_items")
+                # Only a bounded forward-poll snapshot, not an asserted full history.
+                def recent_key(row):
+                    dates = [v for v in (row["published_at_utc"],row["updated_at_utc"]) if v and v <= observed]
+                    return (max(dates,default=""),row["dedupe_key"])
+                excluded_by_policy = max(0,len(source_records)-limit)
+                source_records = sorted(source_records,key=recent_key,reverse=True)[:limit]
         except (urllib.error.URLError, ET.ParseError, ValueError, OSError, TypeError, AttributeError) as exc:
             status = "UNAVAILABLE"
             error = type(exc).__name__ + ": " + str(exc)[:250]
@@ -220,11 +231,12 @@ def collect(config, output, fetcher=None):
         records.extend(source_records)
         receipts.append({"source":source["id"],"url":source["url"],"status":status,"error":error,
                          "payload_sha256":payload_hash,"items_parsed":len(items),
-                         "items_retained":len(source_records),"requested_at_utc":requested,
+                         "items_retained":len(source_records),"items_excluded_by_policy":excluded_by_policy,
+                         "retention_scope":source.get("retention_scope","FULL_PARSED_RESPONSE"),"requested_at_utc":requested,
                          "observed_at_utc":observed})
     status = ("OK" if receipts and all(r["status"]=="OK" for r in receipts) else
               "PARTIAL" if records else "UNAVAILABLE")
-    run = {"schema_version":"1.2","run_id":run_id,"fetch_started_at_utc":started,
+    run = {"schema_version":"1.3","run_id":run_id,"fetch_started_at_utc":started,
            "fetch_completed_at_utc":now(),"status":status,"sources":receipts,
            "coverage_status":"PARTIAL" if known_gaps or status != "OK" else "OK",
            "known_gaps":known_gaps,

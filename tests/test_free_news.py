@@ -105,6 +105,18 @@ class CollectorTest(unittest.TestCase):
             self.assertEqual(run["known_gaps"][0]["source"],"blocked")
             self.assertEqual(called,["https://example.org"])
 
+    def test_explicit_protocol_snapshot_limit(self):
+        import io
+        import json
+        raw = b'<rss><channel><item><title>Old</title><link>https://example.org/a</link><pubDate>Wed, 01 Jan 2025 09:00:00 GMT</pubDate></item><item><title>New</title><link>https://example.org/b</link><pubDate>Thu, 02 Jan 2025 09:00:00 GMT</pubDate></item></channel></rss>'
+        cfg = {"sources":[{"id":"test","url":"https://example.org","enabled":True,"kind":"rss","max_retained_items":1,"retention_scope":"LATEST_1"}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            run = module.collect(cfg,Path(tmp),fetcher=lambda *a,**k:io.BytesIO(raw))
+            self.assertEqual(run["status"],"OK")
+            self.assertEqual(run["sources"][0]["items_parsed"],2)
+            self.assertEqual(run["sources"][0]["items_excluded_by_policy"],1)
+            self.assertEqual(json.loads((Path(tmp)/"items.jsonl").read_text())["title"],"New")
+
 class MergeTest(unittest.TestCase):
     def test_repeat_preserves_earliest(self):
         import json
