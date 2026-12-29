@@ -62,6 +62,49 @@ class CollectorTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as tmp:
             self.assertEqual(module.collect(cfg,Path(tmp),fetcher=lambda *a,**k:io.BytesIO(b'<rss><channel/></rss>'))["status"],"UNAVAILABLE")
 
+    def test_okx_publish_time_not_display_date(self):
+        raw = b'{"code":"0","data":[{"details":[{"title":"t","url":"https://www.okx.com/help/test","pTime":"1761620404821","businessPTime":"1761620400000","annType":"announcements-new-listings"}],"totalPage":"123"}]}'
+        row = module.parse_exchange_announcements(raw,"okx_json")[0]
+        self.assertEqual(row["published_raw"],"1761620404821")
+        self.assertEqual(row["display_date_raw"],"1761620400000")
+        self.assertNotEqual(module.normalize_epoch_ms(row["published_raw"]),module.normalize_epoch_ms(row["display_date_raw"]))
+        self.assertTrue(module.valid_item(row))
+        self.assertIsNone(module.normalize_epoch_ms("2026-11-05"))
+
+    def test_mexc_status_and_url(self):
+        raw = b'{"code":0,"data":[{"details":[{"title":"t","url":"https://www.mexc.com/help/x","postTime":1761620404821},{"title":"wrong","url":"https://notmexc.com/w","postTime":1761620404821}]}]}'
+        a,b = module.parse_exchange_announcements(raw,"mexc_json")
+        self.assertTrue(module.valid_item(a))
+        self.assertFalse(module.valid_item(b))
+        self.assertIsNotNone(module.normalize_epoch_ms(a["published_raw"]))
+        with self.assertRaises(ValueError):
+            module.parse_exchange_announcements(b'{"code":1001}',"mexc_json")
+
+    def test_deribit_no_fabricated_link(self):
+        raw = b'{"jsonrpc":"2.0","result":[{"id":123,"title":"t","publication_timestamp":1761620404821,"body":"do not archive"}]}'
+        url = "https://www.deribit.com/api/v2/public/get_announcements?count=20"
+        row = module.parse_deribit(raw,url)[0]
+        self.assertEqual(row["source_item_id"],"123")
+        self.assertEqual(row["original_url"],url)
+        self.assertEqual(row["link_scope"],"API_COLLECTION_ONLY")
+        self.assertNotIn("body",row)
+
+    def test_disabled_gap_not_polled(self):
+        import io
+        data = b'<rss><channel><item><title>T</title><link>https://example.org/a</link></item></channel></rss>'
+        called = []
+        def fetch(req, **kwargs):
+            called.append(req.full_url)
+            return io.BytesIO(data)
+        cfg = {"sources":[{"id":"ok","url":"https://example.org","enabled":True,"kind":"rss"},
+                          {"id":"blocked","url":"https://blocked.example.org","enabled":False,"disabled_reason":"403"}]}
+        with tempfile.TemporaryDirectory() as tmp:
+            run=module.collect(cfg,Path(tmp),fetcher=fetch)
+            self.assertEqual(run["status"],"OK")
+            self.assertEqual(run["coverage_status"],"PARTIAL")
+            self.assertEqual(run["known_gaps"][0]["source"],"blocked")
+            self.assertEqual(called,["https://example.org"])
+
 class MergeTest(unittest.TestCase):
     def test_repeat_preserves_earliest(self):
         import json

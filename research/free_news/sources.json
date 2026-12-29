@@ -1,19 +1,23 @@
 {
-  "schema_version": "1.1",
+  "schema_version": "1.2",
   "sources": [
     {
       "id": "sec_press",
       "url": "https://www.sec.gov/news/pressreleases.rss",
       "kind": "rss",
       "enabled": true,
-      "category": "regulatory"
+      "category": "regulatory",
+      "validation": "VERIFIED_2026_12_29",
+      "source_class": "PRIMARY"
     },
     {
       "id": "federal_reserve_press",
       "url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "kind": "rss",
       "enabled": true,
-      "category": "macro"
+      "category": "macro",
+      "validation": "VERIFIED_2026_12_29",
+      "source_class": "PRIMARY"
     },
     {
       "id": "ecb_press",
@@ -21,17 +25,20 @@
       "kind": "rss",
       "enabled": true,
       "category": "macro",
-      "validation": "CANDIDATE",
-      "documentation": "https://www.ecb.europa.eu/home/html/rss.en.html"
+      "validation": "VERIFIED_2026_12_29",
+      "documentation": "https://www.ecb.europa.eu/home/html/rss.en.html",
+      "source_class": "PRIMARY"
     },
     {
       "id": "bybit_announcements",
       "url": "https://api.bybit.com/v5/announcements/index?locale=en-US&limit=20&page=1",
       "kind": "bybit_json",
-      "enabled": true,
+      "enabled": false,
       "category": "exchange",
-      "validation": "CANDIDATE",
-      "documentation": "https://bybit-exchange.github.io/docs/v5/announcement"
+      "validation": "UNAVAILABLE_HTTP_403_4_ROUNDS",
+      "documentation": "https://bybit-exchange.github.io/docs/v5/announcement",
+      "disabled_reason": "HTTP 403 on all four initial rounds; do not retry routinely or bypass restriction; official site manual fallback",
+      "source_class": "PRIMARY"
     },
     {
       "id": "coinbase_status",
@@ -39,8 +46,9 @@
       "kind": "atom",
       "enabled": true,
       "category": "exchange_infrastructure",
-      "validation": "CANDIDATE",
-      "documentation": "https://status.coinbase.com/uptime"
+      "validation": "VERIFIED_2026_12_29",
+      "documentation": "https://status.coinbase.com/uptime",
+      "source_class": "PRIMARY"
     },
     {
       "id": "kraken_status",
@@ -48,8 +56,111 @@
       "kind": "atom",
       "enabled": true,
       "category": "exchange_infrastructure",
+      "validation": "VERIFIED_2026_12_29",
+      "documentation": "https://status.kraken.com/uptime",
+      "source_class": "PRIMARY"
+    },
+    {
+      "id": "mexc_announcements",
+      "url": "https://api.mexc.com/api/v3/announcements?language=en-US&page=1&limit=20",
+      "kind": "mexc_json",
+      "enabled": true,
+      "category": "exchange",
+      "source_class": "PRIMARY",
       "validation": "CANDIDATE",
-      "documentation": "https://status.kraken.com/uptime"
+      "documentation": "https://www.mexc.com/api-docs/spot-v3/mexc-platform/get-announcements"
+    },
+    {
+      "id": "okx_announcements",
+      "url": "https://openapi.okx.com/api/v5/support/announcements?page=1",
+      "kind": "okx_json",
+      "enabled": true,
+      "category": "exchange",
+      "source_class": "PRIMARY",
+      "validation": "CANDIDATE",
+      "documentation": "https://www.okx.com/docs-v5/en/#announcement-get-announcements"
+    },
+    {
+      "id": "deribit_announcements",
+      "url": "https://www.deribit.com/api/v2/public/get_announcements?count=20",
+      "kind": "deribit_json",
+      "enabled": true,
+      "category": "exchange",
+      "source_class": "PRIMARY",
+      "validation": "CANDIDATE",
+      "documentation": "https://docs.deribit.com/api-reference/upcoming/account-management/public-get_announcements"
+    },
+    {
+      "id": "coindesk_rss",
+      "url": "https://www.coindesk.com/arc/outboundfeeds/rss/",
+      "kind": "rss",
+      "enabled": true,
+      "category": "crypto_media",
+      "source_class": "SECONDARY",
+      "validation": "CANDIDATE",
+      "documentation": "https://www.coindesk.com/coindesk-news/2021/09/17/coindesk-rss"
+    },
+    {
+      "id": "the_block_rss",
+      "url": "https://www.theblock.co/rss.xml",
+      "kind": "rss",
+      "enabled": true,
+      "category": "crypto_media",
+      "source_class": "SECONDARY",
+      "validation": "CANDIDATE",
+      "documentation": "https://www.theblock.co/News"
+    },
+    {
+      "id": "cointelegraph_rss",
+      "url": "https://cointelegraph.com/rss",
+      "kind": "rss",
+      "enabled": true,
+      "category": "crypto_media",
+      "source_class": "SECONDARY",
+      "validation": "CANDIDATE",
+      "documentation": "https://cointelegraph.com/"
+    },
+    {
+      "id": "ethereum_foundation_blog",
+      "url": "https://blog.ethereum.org/en/feed.xml",
+      "kind": "rss",
+      "enabled": true,
+      "category": "protocol",
+      "source_class": "PRIMARY",
+      "validation": "CANDIDATE",
+      "documentation": "https://blog.ethereum.org/2022/08/31/blog-internationalization"
+    },
+    {
+      "id": "bitcoin_core_news",
+      "url": "https://bitcoincore.org/en/rss.xml",
+      "kind": "rss",
+      "enabled": true,
+      "category": "protocol",
+      "source_class": "PRIMARY",
+      "validation": "CANDIDATE",
+      "documentation": "https://bitcoincore.org/en/rss/"
+    },
+    {
+      "id": "binance_announcements",
+      "url": "wss://api.binance.com/sapi/wss",
+      "kind": "authenticated_websocket",
+      "enabled": false,
+      "category": "exchange",
+      "source_class": "PRIMARY",
+      "validation": "AUTH_REQUIRED_NOT_TESTED",
+      "disabled_reason": "Official announcement WebSocket requires API key; no credentials requested, accessed or reused",
+      "documentation": "https://developers.binance.me/en/docs/products/announcements/general-info"
+    },
+    {
+      "id": "cftc_press",
+      "url": "https://www.cftc.gov/RSS/index.htm",
+      "kind": "rss",
+      "enabled": false,
+      "category": "regulatory",
+      "source_class": "PRIMARY",
+      "validation": "PROVIDER_RSS_DISABLED",
+      "disabled_reason": "CFTC publicly stated RSS temporarily disabled; manual press release fallback",
+      "documentation": "https://www.cftc.gov/RSS/index.htm"
     }
   ]
 }
