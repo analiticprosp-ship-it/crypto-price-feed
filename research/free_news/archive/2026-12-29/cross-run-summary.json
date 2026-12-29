@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "status": "SHADOW_RESEARCH_ONLY_PARTIAL",
+  "date_utc": "2026-12-29",
+  "runs": [
+    52574396613,
+    52574990976
+  ],
+  "archive_manifests": [
+    "run-52574396613-attempt-1/manifest.json",
+    "run-52574990976-attempt-1/manifest.json"
+  ],
+  "counts": {
+    "observations": 340,
+    "unique_source_items": 110,
+    "repeat_observations": 230,
+    "duplicate_receipt_rows": 0,
+    "items_with_response_time": 110,
+    "keys_with_four_observations": 60,
+    "keys_with_two_observations": 50
+  },
+  "source_unique": {
+    "sec_press": 25,
+    "federal_reserve_press": 20,
+    "ecb_press": 15,
+    "coinbase_status": 25,
+    "kraken_status": 25
+  },
+  "future_publication_claims_unique": 3,
+  "reproduction": "Extract both archived ZIPs into separate directories; run scripts/merge_free_news_receipts.py from collector commit c72c8874c6f1f20f68edfc88d672dfd1adc40a84 on the four round*/items.jsonl files. No market join authorized."
+}

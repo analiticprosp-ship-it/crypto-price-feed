@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "status": "SHADOW_RESEARCH_ONLY_PARTIAL",
+  "run_id": 52574990976,
+  "run_attempt": 1,
+  "head_sha": "c72c8874c6f1f20f68edfc88d672dfd1adc40a84",
+  "artifact_id": 18168096555,
+  "artifact_digest": "sha256:e3fc4af04b00a764c421545b45ea6af54bbe4c7c238fab038fbf3d5b0c1a2ef6",
+  "artifact_size_bytes": 54091,
+  "archived_file": "receipts.zip",
+  "source_url": "https://github.com/analiticprosp-ship-it/crypto-price-feed/actions/runs/52574990976/artifacts/18168096555",
+  "original_artifact_expires_at": "2027-03-29T17:28:20Z",
+  "counts": {
+    "observations": 220,
+    "unique_source_items": 110,
+    "repeat_observations": 110,
+    "duplicate_receipt_rows": 0,
+    "items_with_response_time": 110
+  },
+  "source_status": {
+    "sec_press": {
+      "count_per_round": 25,
+      "status": "OK"
+    },
+    "federal_reserve_press": {
+      "count_per_round": 20,
+      "status": "OK"
+    },
+    "ecb_press": {
+      "count_per_round": 15,
+      "status": "OK"
+    },
+    "coinbase_status": {
+      "count_per_round": 25,
+      "status": "OK"
+    },
+    "kraken_status": {
+      "count_per_round": 25,
+      "status": "OK"
+    },
+    "bybit_announcements": {
+      "count_per_round": 0,
+      "status": "UNAVAILABLE_HTTP_403"
+    }
+  },
+  "quality": {
+    "source_claim_after_observation_unique": 3,
+    "source_claim_after_observation_rows": 6
+  },
+  "validation": "Downloaded ZIP digest matched GitHub artifact SHA-256; ZIP CRC passed, run counts, response timestamps and payload hashes matched per-source receipt; all 110 ledger keys had two observations.",
+  "limitations": [
+    "Status feeds report incidents and planned maintenance, not a complete market-news universe.",
+    "Future publication claims are not valid publication anchors; response timestamp is not first public availability.",
+    "No scheduling or automated archive writeback confirmed."
+  ]
+}
