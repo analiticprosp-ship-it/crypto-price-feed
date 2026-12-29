@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "sources": [
     {
       "id": "sec_press",
@@ -14,6 +14,24 @@
       "kind": "rss",
       "enabled": true,
       "category": "macro"
+    },
+    {
+      "id": "ecb_press",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "kind": "rss",
+      "enabled": true,
+      "category": "macro",
+      "validation": "CANDIDATE",
+      "documentation": "https://www.ecb.europa.eu/home/html/rss.en.html"
+    },
+    {
+      "id": "bybit_announcements",
+      "url": "https://api.bybit.com/v5/announcements/index?locale=en-US&limit=20&page=1",
+      "kind": "bybit_json",
+      "enabled": true,
+      "category": "exchange",
+      "validation": "CANDIDATE",
+      "documentation": "https://bybit-exchange.github.io/docs/v5/announcement"
     }
   ]
 }

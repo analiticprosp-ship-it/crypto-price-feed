@@ -1,13 +1,18 @@
-# Free news SHADOW ingestion v1
+# Free news SHADOW ingestion v1.1
 
-Research-only manual pilot for issue #160. No paid CryptoPanic token, production trading, NAV, P&L or detector scoring changes.
+Research-only pilot for issue #160. No paid CryptoPanic token, production trading, NAV, P&L or detector scoring changes.
 
-Initial candidates: SEC press-release RSS and Federal Reserve press RSS. **Candidate endpoints are not yet verified by a GitHub Actions run.** Sources may reject automated clients, change URLs, or include unrelated news. They are not substitutes for broad crypto news coverage.
+SEC and Federal Reserve feeds returned 25 and 20 items respectively in the Nov 24 2026 run 45368107271 (four passing tests). Old artifacts are no longer listed; do not reconstruct prior first-seen observations from publication timestamps. New candidate sources: ECB official press RSS and Bybit public announcements API; successful collection must be demonstrated by current receipts. Bybit only covers the requested first page, not all announcements. CFTC RSS is temporarily disabled per its official RSS page; monitor manually until reenabled.
 
-Run: `python scripts/collect_free_news.py --output /tmp/free-news-receipts`.
+Run: `python scripts/collect_free_news.py --output /tmp/free-news-receipts/round1`.
 Tests: `python -m unittest discover -s tests -p test_free_news.py`.
-Workflow: `free-news-shadow-manual.yml` (manual only). Download run artifact for run.json and items.jsonl; no automatic persistence or schedule.
+Workflow: PR/manual validation, two separate rounds with 15-second pause, merge and upload uniquely named artifacts for up to 90 days (subject to repository policy). This is not a permanent archive or recurring automatic schedule. If any source is incomplete, the run fails visibly while partial receipts are uploaded.
 
-`published_raw` is a source-claimed string and is **not** normalized or verified; `first_seen_at_utc` is observed collection time and **not** the true earliest public availability. Repeated runs do not yet have durable cross-run deduplication. Treat as pilot only; do not backfill event timing from publication date.
+## Timing contract
 
-Next: verify two real workflow receipts; validate feed terms/coverage, UTC parsing, persisted immutable receipts, source expansion, cross-run dedup, retry/backoff, and market-outcome join before proposing scheduling. Missing sources and fields remain explicit.
+- `published_raw` and `updated_raw` preserve source claims separately. Only explicit timezones or epoch milliseconds normalize. Bybit author date is not a publication timestamp; `publishTime` is separate and can be missing.
+- `first_seen_at_utc` in v1.1 means the time the whole response was read, not true earliest public availability. v1.0 pre-request timestamps are legacy and not accepted for causal market joins. `first_response_seen_at_utc` in the ledger uses only v1.1 response-clock records.
+- Receipt hashes identify payloads, not verification of the truth of the headline. Store all observed versions; dedupe by source+ID; identical receipt rows are ignored, and cross-source events require independent entity resolution.
+- Empty responses, invalid items, and network failures are explicit. Feed windows can roll over between polls. Count raw and unique source items separately; do not infer missing history.
+
+Next gates: retain immutable run files outside artifact expiration with a controlled archive and access review; verify actual source coverage; then schedule on default branch only after approval and test PIT market-response joins in SHADOW. No signal acceptance.

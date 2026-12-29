@@ -3,6 +3,7 @@ on:
   pull_request:
     paths:
       - 'scripts/collect_free_news.py'
+      - 'scripts/merge_free_news_receipts.py'
       - 'research/free_news/**'
       - 'tests/test_free_news.py'
       - '.github/workflows/free-news-shadow-manual.yml'
@@ -18,15 +19,28 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - name: Run offline parser unit tests
+      - name: Run offline parser and receipt tests
         run: python -m unittest discover -s tests -p test_free_news.py
-      - name: Run isolated collector
-        run: python scripts/collect_free_news.py --output /tmp/free-news-receipts
+      - name: Collect two distinct observations and merge
+        shell: bash
+        run: |
+          set +e
+          python scripts/collect_free_news.py --output /tmp/free-news-receipts/round1
+          first=$?
+          sleep 15
+          python scripts/collect_free_news.py --output /tmp/free-news-receipts/round2
+          second=$?
+          set -e
+          python scripts/merge_free_news_receipts.py /tmp/free-news-receipts/round1/items.jsonl /tmp/free-news-receipts/round2/items.jsonl --output /tmp/free-news-receipts/ledger.json
+          if [ "$first" != 0 ] || [ "$second" != 0 ]; then
+            echo "::warning::At least one source or round was incomplete; inspect receipts"
+            exit 2
+          fi
       - name: Upload receipts even on partial failure
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: free-news-shadow-receipts
+          name: free-news-shadow-receipts-${{ github.run_id }}-${{ github.run_attempt }}
           path: /tmp/free-news-receipts/
           if-no-files-found: warn
-          retention-days: 14
+          retention-days: 90
