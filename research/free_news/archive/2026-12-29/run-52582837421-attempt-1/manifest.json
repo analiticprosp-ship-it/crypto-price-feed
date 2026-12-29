@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.1",
+  "status": "SHADOW_RESEARCH_ONLY_PARTIAL",
+  "run_id": 52582837421,
+  "run_attempt": 1,
+  "head_sha": "0c2ec51fbd79f4f885671fafbab94f2238ab7746",
+  "artifact_id": 18170926411,
+  "artifact_digest": "sha256:9217c8d5fe1a2cfe4dc7b12a1dcd5e091a1cc2c44bcb37e2b917dc9b66fbd5d5",
+  "artifact_size_bytes": 406338,
+  "archived_file": "receipts.zip",
+  "source_url": "https://github.com/analiticprosp-ship-it/crypto-price-feed/actions/runs/52582837421/artifacts/18170926411",
+  "original_artifact_expires_at": "2027-03-29T18:11:34Z",
+  "counts": {
+    "observations": 1988,
+    "unique_source_items": 994,
+    "repeat_observations": 994,
+    "duplicate_receipt_rows": 0,
+    "items_with_response_time": 994,
+    "source_claim_last_24h": 37,
+    "source_claim_last_72h": 72
+  },
+  "source_unique": {
+    "bitcoin_core_news": 125,
+    "ethereum_foundation_blog": 655,
+    "coindesk_rss": 15,
+    "sec_press": 25,
+    "deribit_announcements": 20,
+    "kraken_status": 25,
+    "okx_announcements": 20,
+    "ecb_press": 15,
+    "federal_reserve_press": 20,
+    "the_block_rss": 19,
+    "cointelegraph_rss": 30,
+    "coinbase_status": 25
+  },
+  "source_failures": {
+    "mexc_announcements": "UNAVAILABLE_JSON_DECODE_BOTH_ROUNDS"
+  },
+  "known_gaps": {
+    "bybit_announcements": "HTTP_403_4_PREVIOUS_ROUNDS",
+    "binance_announcements": "AUTH_REQUIRED_NOT_TESTED",
+    "cftc_press": "PROVIDER_RSS_DISABLED"
+  },
+  "quality": {
+    "source_claim_after_observation_unique": 3,
+    "source_claim_after_observation_rows": 6,
+    "missing_or_unparseable_unique": 0
+  },
+  "validation": "ZIP SHA-256, CRC, source counts, response timestamps and payload hashes verified; 994 keys have two observations. Git blob hash matches local bytes.",
+  "limitations": [
+    "780 protocol records are bootstrapped historical feed contents, not historical point-in-time observations.",
+    "MEXC response did not decode as JSON; cause unconfirmed. Bybit and Binance not polled.",
+    "OKX & MEXC page 1 only; Deribit link points to API collection not an item.",
+    "Media are secondary, no article bodies archived. No market join or automated scheduling."
+  ]
+}

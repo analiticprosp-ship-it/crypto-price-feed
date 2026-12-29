@@ -1,31 +1,44 @@
 {
-  "schema_version": "1.0",
+  "schema_version": "1.1",
   "status": "SHADOW_RESEARCH_ONLY_PARTIAL",
   "date_utc": "2026-12-29",
   "runs": [
     52574396613,
-    52574990976
+    52574990976,
+    52582837421
   ],
   "archive_manifests": [
     "run-52574396613-attempt-1/manifest.json",
-    "run-52574990976-attempt-1/manifest.json"
+    "run-52574990976-attempt-1/manifest.json",
+    "run-52582837421-attempt-1/manifest.json"
   ],
   "counts": {
-    "observations": 340,
-    "unique_source_items": 110,
-    "repeat_observations": 230,
+    "observations": 2328,
+    "unique_source_items": 994,
+    "repeat_observations": 1334,
     "duplicate_receipt_rows": 0,
-    "items_with_response_time": 110,
-    "keys_with_four_observations": 60,
-    "keys_with_two_observations": 50
+    "items_with_response_time": 994,
+    "observations_per_key": {
+      "2": 884,
+      "4": 50,
+      "6": 60
+    }
   },
   "source_unique": {
+    "bitcoin_core_news": 125,
+    "ethereum_foundation_blog": 655,
+    "coindesk_rss": 15,
     "sec_press": 25,
-    "federal_reserve_press": 20,
+    "deribit_announcements": 20,
+    "kraken_status": 25,
+    "okx_announcements": 20,
     "ecb_press": 15,
-    "coinbase_status": 25,
-    "kraken_status": 25
+    "federal_reserve_press": 20,
+    "the_block_rss": 19,
+    "cointelegraph_rss": 30,
+    "coinbase_status": 25
   },
   "future_publication_claims_unique": 3,
-  "reproduction": "Extract both archived ZIPs into separate directories; run scripts/merge_free_news_receipts.py from collector commit c72c8874c6f1f20f68edfc88d672dfd1adc40a84 on the four round*/items.jsonl files. No market join authorized."
+  "missing_or_unparseable_unique": 0,
+  "reproduction": "Extract all three ZIPs into separate directories; run scripts/merge_free_news_receipts.py from collector commit 0c2ec51fbd79f4f885671fafbab94f2238ab7746 on all six round*/items.jsonl files. No market join authorized."
 }
