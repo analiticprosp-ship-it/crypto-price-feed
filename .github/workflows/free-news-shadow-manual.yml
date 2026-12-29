@@ -4,8 +4,10 @@ on:
     paths:
       - 'scripts/collect_free_news.py'
       - 'scripts/merge_free_news_receipts.py'
+      - 'scripts/archive_free_news_poll.py'
       - 'research/free_news/**'
       - 'tests/test_free_news.py'
+      - 'tests/test_free_news_archive.py'
       - '.github/workflows/free-news-shadow-manual.yml'
   workflow_dispatch:
 permissions:
@@ -20,7 +22,7 @@ jobs:
         with:
           python-version: '3.11'
       - name: Run offline parser and receipt tests
-        run: python -m unittest discover -s tests -p test_free_news.py
+        run: python -m unittest discover -s tests -p 'test_free_news*.py'
       - name: Collect two distinct observations and merge
         shell: bash
         run: |
