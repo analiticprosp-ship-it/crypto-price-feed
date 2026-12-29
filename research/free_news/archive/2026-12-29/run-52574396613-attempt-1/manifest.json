@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0",
+  "status": "SHADOW_RESEARCH_ONLY_PARTIAL",
+  "run_id": 52574396613,
+  "run_attempt": 1,
+  "head_sha": "0ca29e5671c7b03621c8a4d473922550a7e0e476",
+  "artifact_id": 18166692950,
+  "artifact_digest": "sha256:d870a9436c08120ac15e092e8ebb5c8cc2f014d139003665f0c3d5e30ff437dc",
+  "artifact_size_bytes": 32884,
+  "archived_file": "receipts.zip",
+  "source_url": "https://github.com/analiticprosp-ship-it/crypto-price-feed/actions/runs/52574396613/artifacts/18166692950",
+  "original_artifact_expires_at": "2027-03-29T17:25:05Z",
+  "counts": {
+    "observations": 120,
+    "unique_source_items": 60,
+    "repeat_observations": 60,
+    "duplicate_receipt_rows": 0,
+    "items_with_response_time": 60
+  },
+  "source_status": {
+    "sec_press": {
+      "count_per_round": 25,
+      "status": "OK"
+    },
+    "federal_reserve_press": {
+      "count_per_round": 20,
+      "status": "OK"
+    },
+    "ecb_press": {
+      "count_per_round": 15,
+      "status": "OK"
+    },
+    "bybit_announcements": {
+      "count_per_round": 0,
+      "status": "UNAVAILABLE_HTTP_403"
+    }
+  },
+  "validation": "Downloaded ZIP digest matched GitHub artifact SHA-256; ZIP CRC passed, run counts, response timestamps and payload hashes matched per-source receipt; all 60 ledger keys had two observations.",
+  "limitations": [
+    "No historical continuity before this receipt; older artifact expired.",
+    "Not earliest public availability, not event-level cross-source dedup, not signal acceptance.",
+    "No recurrence or automatic archive writeback confirmed."
+  ]
+}
