@@ -1,0 +1,22 @@
+name: P1 Thanksgiving free source probe
+on:
+  push:
+    branches: ['research/p1-thanksgiving-cross-asset-v1']
+    paths: ['research/p1_thanksgiving_free_source_probe.py','.github/workflows/p1-thanksgiving-free-source-probe.yml']
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python research/p1_thanksgiving_free_source_probe.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: source-coverage
+          path: |
+            source-probe.json
+            *_1h.json
+            *_5m.json
+            *_1d.json

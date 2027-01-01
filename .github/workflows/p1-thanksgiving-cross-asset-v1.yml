@@ -1,0 +1,19 @@
+name: P1 Thanksgiving cross asset shadow
+on:
+  push:
+    branches: ['research/p1-thanksgiving-cross-asset-v1']
+    paths: ['research/p1_thanksgiving_cross_asset_v1.py', '.github/workflows/p1-thanksgiving-cross-asset-v1.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: python research/p1_thanksgiving_cross_asset_v1.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: thanksgiving-results
+          path: thanksgiving-results.json
